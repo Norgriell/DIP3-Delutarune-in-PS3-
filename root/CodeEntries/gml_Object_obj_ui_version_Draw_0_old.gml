@@ -1,0 +1,1 @@
+var code = "draw_set_color(c_gray);\ndraw_set_alpha(_alpha);\ndraw_set_font(_font);\nif (_copyright_enabled)\n{\n    draw_text_transformed(x + 16, y + 24, _copyright_text, _scale, _scale, 0);\n}\ndraw_text_transformed(x + 16, y + 40, _version_text, _scale, _scale, 0);\ndraw_set_color(c_white);\ndraw_set_alpha(1);\n";
