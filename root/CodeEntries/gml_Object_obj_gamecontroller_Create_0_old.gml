@@ -1,0 +1,1 @@
+var code = "if (instance_number(obj_gamecontroller) > 1)\n{\n    instance_destroy();\n    exit;\n}\nis_connecting_controller = 3;\ngamepad_active = 0;\ngamepad_id = 0;\ngamepad_shoulderlb_reassign = 0;\ngamepad_type = \"\";\nif (!variable_global_exists(\"gamepad_type\"))\n{\n    global.gamepad_type = \"N/A\";\n}\n";
