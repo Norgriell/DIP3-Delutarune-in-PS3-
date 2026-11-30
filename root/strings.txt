@@ -1,0 +1,3175 @@
+prototype
+@@array@@
+arguments
+is_console
+argument0
+ini_open
+string_lower
+name
+current_ini
+savedata
+ds_map_find_value
+file
+is_undefined
+
+data
+ini_open_from_string
+gml_Script_ossafe_ini_open
+method
+ossafe_ini_open
+gml_Script_game_restart_true
+gml_Script_ossafe_game_end
+ossafe_game_end
+os_type
+gml_Script_scr_is_switch_os
+scr_is_switch_os
+gml_Script_scr_is_valid_mic_platform
+scr_is_valid_mic_platform
+file_text_open_read
+undefined
+num_lines
+string_byte_length
+
+
+string_pos
+newline_pos
+nextline_pos
+string_char_at
+
+gml_Script_substr
+line
+gml_Script_strlen
+lines
+ds_map_create
+handle
+is_write
+ds_map_set
+text
+line_read
+gml_Script_ossafe_file_text_open_read
+ossafe_file_text_open_read
+gml_Script_scr_ossafe_init
+scr_ossafe_init
+@@NewGMLArray@@
+titles
+deltarune_ch1.sav
+DELTARUNESaveData
+gml_Script_scr_save_data_file
+@@NewGMLObject@@
+n/a
+gml_Script_scr_switch_title
+DELTARUNE
+gml_Script_scr_ps4_title
+gml_Script_scr_get_supported_demo_titles
+scr_get_supported_demo_titles
+os_get_config
+SWITCH_OZ
+deltarune.sav
+PS5
+PS5_TEST
+gml_Script_scr_get_supported_full_titles
+scr_get_supported_full_titles
+app_id
+argument1
+save_data_file
+@@NullObject@@
+scr_switch_title
+title_id
+fingerprint
+argument2
+scr_ps4_title
+slottitle
+filename
+scr_save_data_file
+title
+save_data
+gml_Script_scr_pending_save_data
+scr_pending_save_data
+gml_Script_scr_is_demo_title
+scr_is_demo_title
+gml_Script_scr_is_full_title
+scr_is_full_title
+N/A
+product_title
+DELTARUNE Chapter 1&2
+
+lang
+ja
+『DELTARUNE Chapter 1&2』の
+
+DELTARUNE Chapter 1&2 Demo
+
+『DELTARUNE Chapter 1&2 体験版』の
+
+DELTARUNE Chapter 1&2 [Demo]
+
+体験版『DELTARUNE Chapter 1&2』の
+
+DELTARUNE [Nintendo Switch]
+
+Nintendo Switch版『DELTARUNE』の
+
+DELTARUNE [PlayStation~4]#
+PlayStation~4版『DELTARUNE』の#
+gml_Script_scr_get_app_title
+scr_get_app_title
+DELTARUNE Chapter 1&2 [2021 demo]
+『DELTARUNE Chapter 1&2』（2021年）
+DELTARUNE Chapter 1&2 Demo [2025 demo]
+『DELTARUNE Chapter 1&2 体験版』（2025年）
+DELTARUNE Chapter 1&2 [Demo]
+体験版『DELTARUNE Chapter 1&2』
+DELTARUNE [Nintendo Switch]
+『DELTARUNE』（Nintendo Switch版）
+DELTARUNE [PlayStation~4]
+PlayStation~4版『DELTARUNE』
+gml_Script_scr_get_app_title_choice_text
+scr_get_app_title_choice_text
+savedata_async_id
+savedata_async_load
+slot_size
+Deltarune
+buffer_async_group_begin
+showdialog
+buffer_async_group_option
+savepadindex
+DELTARUNE Save Data
+subtitle
+saveslotsize
+buffer_create
+savedata_buffer
+buffer_load_async
+load in progress
+savedata_debuginfo
+buffer_async_group_end
+gml_Script_ossafe_savedata_load_old_check
+ossafe_savedata_load_old_check
+ds_list_create
+new_list
+i
+ds_list_add
+ds_list_write
+list_string
+myfileid
+ds_list_destroy
+gml_Script_scr_ds_list_write
+scr_ds_list_write
+file_text_open_write
+gml_Script_ossafe_file_text_open_write
+ossafe_file_text_open_write
+file_text_eof
+gml_Script_ossafe_file_text_eof
+ossafe_file_text_eof
+input_held
+gml_Script_button1_h
+button1_h
+file_text_close
+ds_map_destroy
+gml_Script_ossafe_file_text_close
+ossafe_file_text_close
+input_released
+gml_Script_button1_r
+button1_r
+gpu_set_blendenable
+gml_Script_draw_enable_alphablend
+draw_enable_alphablend
+argument4
+temp
+argument3
+draw_rectangle
+gml_Script_ossafe_fill_rectangle
+ossafe_fill_rectangle
+button0
+button1
+button2
+os_get_info
+os_map
+ps4_confirm_button
+ds_map_size
+mapsize
+ds_map_find_first
+key
+enter_button_assign
+ds_map_find_next
+default_button0
+default_button1
+default_button2
+input_k
+input_g
+gamepad_shoulderlb_reassign
+gml_Script_scr_controls_default
+scr_controls_default
+file_delete
+ds_map_delete
+gml_Script_ossafe_file_delete
+ossafe_file_delete
+gml_Script_launch_parameters
+param_data
+parameter_count
+p_num
+parameter_string
+param
+launcher
+is_launcher
+switch_
+_
+string_split
+param_parts
+real
+switch_id
+returning_
+returning
+gml_Script_scr_init_launch_parameters
+scr_init_launch_parameters
+launch_parameters
+launch_data
+switchlogin
+variable_global_exists
+parameters
+string
+param_formatted
+array_length
+ 
+gml_Script_get_chapter_switch_parameters
+get_chapter_switch_parameters
+gml_Script_is_original_launcher
+is_original_launcher
+gml_Script_up_h
+up_h
+gml_Script_button2_h
+button2_h
+file_exists
+gml_Script_ossafe_file_exists
+ossafe_file_exists
+input_pressed
+gml_Script_button3_p
+button3_p
+argument
+_val
+_max
+_min
+_old
+gml_Script_scr_wrap
+scr_wrap
+ini_close
+gml_Script_ossafe_ini_close
+ossafe_ini_close
+file_text_write_real
+gml_Script_ossafe_file_text_write_real
+ossafe_file_text_write_real
+gml_Script_right_p
+right_p
+bg
+xx
+yy
+window_get_width
+scale
+@@This@@
+background_get_height
+background_get_width
+draw_background_stretched
+gml_Script_scr_draw_background_ps4
+scr_draw_background_ps4
+gml_Script_ossafe_file_text_read_string
+ds_list_read
+gml_Script_scr_ds_list_read
+scr_ds_list_read
+gpu_set_texfilter
+gml_Script_texture_set_interpolation
+texture_set_interpolation
+file_text_read_string
+ossafe_file_text_read_string
+gml_Script_scr_init
+scr_init
+choice_text
+choice_value
+gml_Script_create_choice
+create_choice
+$$$$temp$$$$
+gml_Script_get_chapter_confirm_sound
+get_chapter_confirm_sound
+en
+The Beginning
+はじまり
+A Cyber's World
+サイバーワールド
+Late Night
+レイトナイト
+Prophecy
+予言
+Festival Day
+お祭り
+- -
+gml_Script_get_chapter_title
+get_chapter_title
+v23
+version
+gml_Script_get_version
+get_version
+gml_Script_scr_completed_chapter_any_slot
+gml_Script_get_chapter_icon_index
+get_chapter_icon_index
+gml_Script_get_title
+get_title
+string_length
+strlen
+gml_Script_right_h
+right_h
+G_
+G
+gml_Script_scr_ini_chapter
+scr_ini_chapter
+gml_Script_button3_h
+button3_h
+_exists
+filech
+gml_Script_scr_chapter_save_file_exists
+scr_chapter_save_file_exists
+gml_Script_scr_chapter_save_file_exists_in_slot
+scr_chapter_save_file_exists_in_slot
+_file_exists
+scr_completed_chapter_any_slot
+gml_Script_scr_completed_chapter_in_slot
+scr_completed_chapter_in_slot
+_fought
+_slot
+gml_Script_scr_get_ura_value
+_result
+gml_Script_scr_fought_secret_boss_any_slot
+scr_fought_secret_boss_any_slot
+dr.ini
+_ini_file
+ini_read_real
+_ini_value
+gml_Script_scr_get_ini_value
+scr_get_ini_value
+iniwrite
+ini_write_real
+gml_Script_scr_set_ini_value
+scr_set_ini_value
+_list
+_value
+gml_Script_scr_get_ini_value_all_slots
+scr_get_ini_value_all_slots
+completed_previous
+completed_current
+in_progress
+gml_Script_scr_is_chapter_revealed
+scr_is_chapter_revealed
+highest_revealed
+chapter
+gml_Script_get_highest_revealed_chapter
+get_highest_revealed_chapter
+URA
+ini_section_exists
+gml_Script_scr_has_ura_data
+scr_has_ura_data
+_result_list
+k
+UraBoss
+ini_key_exists
+ura_data_exists
+filech1_
+jevil_status
+gml_Script_ossafe_file_text_readln
+othername_list
+gml_Script_ossafe_file_text_read_real
+hp_list
+maxhp_list
+at_list
+df_list
+mag_list
+guts_list
+charweapon_list
+chararmor1_list
+chararmor2_list
+weaponstyle_list
+file_text_read_real
+file_text_readln
+q
+j
+item_list
+keyitem_list
+weapon_list
+armor_list
+litem_list
+phone_list
+flag_list
+ds_list_find_value
+uraboss
+result
+current_result
+new_result
+completed_result
+gml_Script_scr_set_ura_value
+gml_Script_scr_convert_ura_data
+scr_convert_ura_data
+scr_get_ura_value
+scr_set_ura_value
+gamepad_id
+gamepad_button_check_pressed
+gml_Script_button1_p
+button1_p
+gml_Script_left_h
+left_h
+gml_Script_object_get_depth
+myDepth
+instance_create_depth
+gml_Script_instance_create
+instance_create
+file_text_write_string
+gml_Script_ossafe_file_text_write_string
+ossafe_file_text_write_string
+gml_Script_ossafe_savedata_load
+ossafe_savedata_load
+_title
+gml_Script_ossafe_savedata_load_title
+save_loading
+gml_Script_ossafe_savedata_title_exists
+ossafe_savedata_title_exists
+gml_Script_ossafe_savedata_load_switch_title
+gml_Script_ossafe_savedata_load_ps4_title
+save_not_found
+ossafe_savedata_load_title
+save_file_format
+ps4_titleid
+ps4_fingerprint
+ossafe_savedata_load_ps4_title
+switch_save_data_unmount
+switch_save_data_mount
+ossafe_savedata_load_switch_title
+ds_map_set_post
+
+
+ossafe_file_text_readln
+gml_Script_snd_free_all
+room_goto
+game_restart_true
+json_encode
+json
+buffer_write
+buffer_get_size
+buffer_save_async
+save in progress
+gml_Script_ossafe_savedata_save
+ossafe_savedata_save
+file_text_writeln
+gml_Script_ossafe_file_text_writeln
+ossafe_file_text_writeln
+gml_Script_down_h
+down_h
+ossafe_file_text_read_real
+gml_Script_up_p
+up_p
+obj_astream
+instance_destroy
+snd_free_all
+axis_value
+__returnvalue
+gamepad_axis_value
+gml_Script_scr_gamepad_axis_check
+scr_gamepad_axis_check
+objID
+ret
+__objectID2Depth
+array_length_1d
+object_get_depth
+x1
+y1
+x2
+y2
+col1
+argument5
+col2
+argument6
+col3
+argument7
+col4
+outline
+argument_count
+argument8
+draw_rectangle_color
+gml_Script_ossafe_fill_rectangle_color
+ossafe_fill_rectangle_color
+gml_Script_left_p
+left_p
+gml_Script_down_p
+down_p
+gml_Script_button2_p
+button2_p
+str
+pos
+len
+string_copy
+substr
+_copyright_enabled
+(C) Toby Fox 2018-2026
+_copyright_text
+DELTARUNE 
+_version_text
+_scale
+_alpha
+_font
+gml_Script_anon_gml_Object_obj_ui_version_Create_0_379_gml_Object_obj_ui_version_Create_0
+set_screen_state
+gml_Script_anon_gml_Object_obj_ui_version_Create_0_533_gml_Object_obj_ui_version_Create_0
+set_alpha
+draw_set_color
+draw_set_alpha
+draw_set_font
+y
+x
+draw_text_transformed
+_parent
+_init
+_text
+_y_pos
+_input_enabled
+_choices
+_choice_index
+_color
+_text_prompt_y_pos
+_line_height
+_fade_in
+_timer
+_version_display
+_register_display
+_register_text
+_prompt_text
+~
+#
+choice_data
+choice
+id
+init
+align_center
+highlight
+disable_input
+reset
+gml_Script_anon_gml_Object_obj_screen_start_Create_0_661_gml_Object_obj_screen_start_Create_0
+gml_Script_anon_gml_Object_obj_screen_start_Create_0_1838_gml_Object_obj_screen_start_Create_0
+fade_in
+gml_Script_anon_gml_Object_obj_screen_start_Create_0_1888_gml_Object_obj_screen_start_Create_0
+gml_Script_anon_gml_Object_obj_screen_start_Create_0_1953_gml_Object_obj_screen_start_Create_0
+enable_input
+gml_Script_anon_gml_Object_obj_screen_start_Create_0_2013_gml_Object_obj_screen_start_Create_0
+trigger_event
+gml_Script_anon_gml_Object_obj_screen_start_Create_0_2190_gml_Object_obj_screen_start_Create_0
+gml_Script_anon_gml_Object_obj_screen_start_Create_0_2313_gml_Object_obj_screen_start_Create_0
+enable_select
+gml_Script_anon_gml_Object_obj_screen_start_Create_0_2525_gml_Object_obj_screen_start_Create_0
+clean_up
+lerp
+ystart
+audio_play_sound
+draw_set_halign
+string_height
+__y_pos
+draw_text_ext_transformed
+string_width
+draw_sprite_ext
+_chapter
+_chapter_choice
+_chapter_title
+_title_enabled
+_scroll_enabled
+_enabled
+_enable_select
+_enable_confirm
+_is_highlighted
+_icon_index
+_completed_files
+Chapter 
+chapter_text
+disable
+set_font
+Play
+プレイする
+play_text
+Do Not
+もどる
+cancel_text
+confirm_choice
+cancel_choice
+hide_choices
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_678_gml_Object_obj_ui_chapter_Create_0
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_1711_gml_Object_obj_ui_chapter_Create_0
+get_chapter
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_1759_gml_Object_obj_ui_chapter_Create_0
+enable
+is_completed
+completed
+current_exists
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_1806_gml_Object_obj_ui_chapter_Create_0
+hide_heart
+hide_title
+show_choices
+disable_scroll
+show_heart
+show_title
+enable_scroll
+launch_game
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_2549_gml_Object_obj_ui_chapter_Create_0
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_3200_gml_Object_obj_ui_chapter_Create_0
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_3258_gml_Object_obj_ui_chapter_Create_0
+visible
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_3317_gml_Object_obj_ui_chapter_Create_0
+highlight_choice
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_3512_gml_Object_obj_ui_chapter_Create_0
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_3623_gml_Object_obj_ui_chapter_Create_0
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_3852_gml_Object_obj_ui_chapter_Create_0
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_3912_gml_Object_obj_ui_chapter_Create_0
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_3971_gml_Object_obj_ui_chapter_Create_0
+disable_all
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_4174_gml_Object_obj_ui_chapter_Create_0
+gml_Script_anon_gml_Object_obj_ui_chapter_Create_0_4303_gml_Object_obj_ui_chapter_Create_0
+select
+star_index
+view_wport
+savedata_error
+savedata_pause
+savedata_app_id
+old_savedata_check
+_load_state
+_pending_title
+_pending_titles
+_full_titles
+_demo_titles
+application_surface_enable
+application_surface_draw_enable
+switch_accounts_select_account
+switch_accounts_is_user_open
+switch_accounts_open_user
+switch_controller_support_set_defaults
+switch_controller_support_set_singleplayer_only
+switch_controller_set_supported_styles
+ps4_touchpad_mouse_enable
+gml_Script_anon_gml_Object_obj_init_console_Create_0_960_gml_Object_obj_init_console_Create_0
+os_get_language
+_locale
+switch_language_get_desired_language
+_lang
+instance_exists
+_input
+gml_Script_load_default_settings_gml_Object_obj_init_console_Create_0
+load_default_settings
+true_config.ini
+date_current_datetime
+__DT
+ini_write_string
+gml_Script_create_new_save_file_gml_Object_obj_init_console_Create_0
+create_new_save_file
+LANG
+ini_read_string
+gml_Script_convert_loaded_file_gml_Object_obj_init_console_Create_0
+convert_loaded_file
+adjusted_list
+gml_Script_dequeue_full_title_gml_Object_obj_init_console_Create_0
+dequeue_full_title
+gml_Script_dequeue_demo_title_gml_Object_obj_init_console_Create_0
+dequeue_demo_title
+async_load
+status
+load failed: 
+load succeeded
+buffer_read
+json_decode
+buffer_delete
+prev_title
+audio_group_load
+init_complete
+load_prompt
+array_insert
+save failed: 
+save succeeded
+switch_save_data_commit
+ww
+window_get_height
+wh
+application_surface
+surface_get_width
+sw
+surface_get_height
+sh
+window_scale
+floor
+window_xofs
+window_yofs
+draw_surface_ext
+scale_w
+scale_h
+min
+_grid_display
+日本語
+English
+language_text
+language_choice
+Quit
+終了
+quit_text
+quit_choice
+version_display
+gml_Script_anon_gml_Object_obj_screen_select_footer_Create_0_395_gml_Object_obj_screen_select_footer_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_footer_Create_0_1506_gml_Object_obj_screen_select_footer_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_footer_Create_0_1621_gml_Object_obj_screen_select_footer_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_footer_Create_0_1781_gml_Object_obj_screen_select_footer_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_footer_Create_0_1985_gml_Object_obj_screen_select_footer_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_footer_Create_0_2045_gml_Object_obj_screen_select_footer_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_footer_Create_0_2222_gml_Object_obj_screen_select_footer_Create_0
+scroll_footer_up
+scroll_footer_down
+_target_chapter
+_callback
+_initialize_text
+get_text
+get_font
+alarm
+gml_Script_anon_gml_Object_obj_screen_loading_Create_0_166_gml_Object_obj_screen_loading_Create_0
+show_loading_screen
+INITIALIZING
+CHAPTER 
+CHAPTER 
+を
+はじめます
+LOADING
+CHAPTER
+SELECT
+チャプター
+選択画面
+よみこみ中
+gml_Script_anon_gml_Object_obj_screen_loading_Create_0_394_gml_Object_obj_screen_loading_Create_0
+gml_Script_anon_gml_Object_obj_screen_loading_Create_0_767_gml_Object_obj_screen_loading_Create_0
+room_height
+room_width
+_disabled
+_input_buffer
+_input_time
+_heart_enabled
+_text_offset
+_centered
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_550_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_701_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_751_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_810_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_875_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_968_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_1100_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_1190_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_1255_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_1369_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_1485_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_1599_gml_Object_obj_ui_choice_Create_0
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_1657_gml_Object_obj_ui_choice_Create_0
+heart_offset
+_slots
+_chapters
+_chapter_index
+max_chapter
+max_available_chapter
+new_chapter
+gml_Script_anon_gml_Object_obj_screen_select_list_Create_0_895_gml_Object_obj_screen_select_list_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_list_Create_0_968_gml_Object_obj_screen_select_list_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_list_Create_0_1076_gml_Object_obj_screen_select_list_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_list_Create_0_1249_gml_Object_obj_screen_select_list_Create_0
+highlight_chapter
+gml_Script_anon_gml_Object_obj_screen_select_list_Create_0_1474_gml_Object_obj_screen_select_list_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_list_Create_0_1688_gml_Object_obj_screen_select_list_Create_0
+highlight_bottom
+gml_Script_anon_gml_Object_obj_screen_select_list_Create_0_1785_gml_Object_obj_screen_select_list_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_list_Create_0_1878_gml_Object_obj_screen_select_list_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_list_Create_0_2057_gml_Object_obj_screen_select_list_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_list_Create_0_2236_gml_Object_obj_screen_select_list_Create_0
+target_index
+scroll_list_up
+scroll_list_down
+spr_aftereffect
+fadeout
+xscale
+yscale
+_active
+_disable_timer
+depth
+gml_Script_anon_gml_Object_obj_screen_transition_Create_0_373_gml_Object_obj_screen_transition_Create_0
+gml_Script_anon_gml_Object_obj_screen_transition_Create_0_505_gml_Object_obj_screen_transition_Create_0
+start
+_loading
+sprite_exists
+sprite_delete
+sprite_create_from_surface
+sprite_set_offset
+_grid_lines
+highest_chapter_obtained
+max_width
+x_offset
+grid_line
+gml_Script_anon_gml_Object_obj_ui_grid_Create_0_1025_gml_Object_obj_ui_grid_Create_0
+roominit
+window_enable_borderless_fullscreen
+window_set_caption
+isoriginallauncher
+display_get_height
+display_height
+display_get_width
+display_width
+window_size_multiplier
+_ww
+set_windowsize
+FULLSCREEN
+SCREEN
+dofullscreen
+window_set_fullscreen
+window_set_size
+window_get_fullscreen
+isfullscreen
+gml_Script_anon_gml_Object_obj_init_pc_Create_0_145_gml_Object_obj_init_pc_Create_0
+window_center
+surface_resize
+room
+nowfullscreen
+gml_Script_anon_gml_Object_obj_input_Create_0_113_gml_Object_obj_input_Create_0
+gamepad_active
+keyboard_check
+gamepad_button_check
+debug
+bgm
+audio_exists
+_current_state
+_chapter_in_progress
+_chapter_completed
+_restart_room
+_launch_data
+_load_type
+change_state
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_572_gml_Object_obj_CHAPTER_SELECT_Create_0
+start_bgm
+create_select_screen
+stop_bgm
+create_start_screen
+create_continue_screen
+create_start_next_screen
+create_load_prompt_screen
+create_load_prompt_multiple_screen
+create_load_deny_confirm_screen
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_2324_gml_Object_obj_CHAPTER_SELECT_Create_0
+Would you like to start from Chapter 1?
+Chapter 1から始めますか？
+start_text
+Yes
+はい
+yes_text
+No
+いいえ
+no_text
+choices
+choice_offset
+start_screen
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_4071_gml_Object_obj_CHAPTER_SELECT_Create_0
+Continue from Chapter 
+?
+continue_text
+から続けますか？
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_4631_gml_Object_obj_CHAPTER_SELECT_Create_0
+ was completed.
+はクリア済みです。
+Play Chapter 
+play_next_text
+をプレイ
+Chapter Select
+チャプター選択
+chapter_select_text
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_5285_gml_Object_obj_CHAPTER_SELECT_Create_0
+select_screen
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_6108_gml_Object_obj_CHAPTER_SELECT_Create_0
+Save Data found.
+Import this Save Data?
+(This will only be asked once.)
+load_text
+セーブデータを検出しました。
+このセーブデータを取り込みますか？
+（この確認は一度しか行いません）
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_6270_gml_Object_obj_CHAPTER_SELECT_Create_0
+Multiple DELTARUNE Save Files found.
+Would you like to import one of these?
+(This will only be asked once.)
+ 
+ 
+複数の『DELTARUNE』セーブデータが存在します。
+どれか1つを取り込みますか？
+（この確認は一度しか行いません）
+ 
+ 
+title_choice
+new_choice
+Do Not Import
+取り込まない
+do_not_text
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_7012_gml_Object_obj_CHAPTER_SELECT_Create_0
+Proceed without importing?
+取り込まずに進めますか？
+deny_text
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_7945_gml_Object_obj_CHAPTER_SELECT_Create_0
+event_name
+event_value
+room_restart
+show_transition
+quit
+toggle_language
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_8479_gml_Object_obj_CHAPTER_SELECT_Create_0
+audio_sound_gain
+sound_file
+volume
+audio_sound_length
+room_speed
+round
+delay
+transition
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_11462_gml_Object_obj_CHAPTER_SELECT_Create_0
+audio_stop_all
+chapstring
+rom:/chapter
+_switch/
+game_change
+-game data.win
+/chapter
+_windows
+-game /app0/games/chapter
+_ps4/game.win
+_ps5/game.win
+_mac
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_12015_gml_Object_obj_CHAPTER_SELECT_Create_0
+game_end
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_12850_gml_Object_obj_CHAPTER_SELECT_Create_0
+target_lang
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_12901_gml_Object_obj_CHAPTER_SELECT_Create_0
+audio_is_playing
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_13327_gml_Object_obj_CHAPTER_SELECT_Create_0
+audio_stop_sound
+gml_Script_anon_gml_Object_obj_CHAPTER_SELECT_Create_0_13477_gml_Object_obj_CHAPTER_SELECT_Create_0
+console_init
+pc_init
+_footer
+latest_chapter
+gml_Script_anon_gml_Object_obj_screen_select_Create_0_271_gml_Object_obj_screen_select_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_Create_0_524_gml_Object_obj_screen_select_Create_0
+gml_Script_anon_gml_Object_obj_screen_select_Create_0_598_gml_Object_obj_screen_select_Create_0
+instance_number
+is_connecting_controller
+gamepad_type
+controllerUpdate
+gamepad_get_device_count
+gamepad_is_connected
+abs
+gamepad_get_description
+gamepad_get_guid
+gamepad_description
+4c05e60c000000000000504944564944
+***** Remap controller: 
+ to 
+DualSense Wireless Controller
+show_debug_message
+a:b1,b:b2,x:b0,y:b3,back:b8,start:b9,leftstick:b10,rightstick:b11,leftshoulder:b4,rightshoulder:b5,dpup:h0.1,dpdown:h0.4,dpleft:h0.8,dpright:h0.2,leftx:a0,lefty:a1,rightx:a2,righty:a5,lefttrigger:a3,righttrigger:a4,
+mapping
+4c05e60c000000000000504944564944,
+,
+gamepad_test_mapping
+switch_controller_support_show
+switch_controller_support_get_selected_id
+***** Event = 
+event_type
+gamepad discovered
+gamepad lost
+pad_index
+pad
+***** Connected controller: 
+ | 
+gml_Script_anon_gml_Object_obj_ui_grid_line_Create_0_121_gml_Object_obj_ui_grid_line_Create_0
+gml_Script_anon_gml_Object_obj_ui_grid_line_Create_0_588_gml_Object_obj_ui_grid_line_Create_0
+_index
+Default
+@@SleepMargin
+30
+@@DrawColour
+4294967295
+ch5_select
+ch5_select.ogg
+ch2_select
+ch1_select
+ch3_select
+snd_select
+ch4_select
+ch4_select.ogg
+snd_swing
+snd_menumove
+AUDIO_DRONE
+AUDIO_DRONE.ogg
+audiogroup_default
+spr_ui_star
+spr_chapterIcon
+spr_ui_crystal
+spr_horzBar
+spr_heart
+spr_vertBar
+spr_ui_dot
+spr_text_register
+scr_os_checks
+fnt_comicsans_ja
+HappyRuikaKyohkan-07
+fnt_main_ja
+JF-Dot-Shinonome14.ttf
+fnt_main
+8bitoperator JVE
+fnt_comicsans
+Comic Sans MS
+fnt_mainbig
+fnt_dotumche
+DotumChe
+fnt_small
+Crypt of Tomorrow
+fnt_small_ja
+FTT-UDKakugoC80 M
+fnt_dotumche_ja
+fnt_mainbig_ja
+JF Dot Shinonome Gothic 14
+obj_ui_version
+obj_screen_start
+obj_ui_chapter
+obj_init_console
+obj_screen_select_footer
+obj_screen_loading
+obj_ui_choice
+obj_screen_select_list
+obj_screen_transition
+obj_ui_grid
+obj_init_pc
+obj_input
+obj_CHAPTER_SELECT
+obj_screen_select
+obj_gamecontroller
+obj_ui_grid_line
+obj_restart_true
+PLACE_CHAPTER_SELECT_2x
+Instances
+Background
+PLACE_CHAPTER_SELECT
+room_restart_true
+Compatibility_Instances_Depth_0
+Compatibility_Colour
+fallbacktexture.png
+__yy__0fallbacktexture.png_yyg_auto_gen_tex_group_name_
+DynTex
+.yytex
+default
+gml_GlobalScript_ossafe_ini_open
+gml_GlobalScript_ossafe_game_end
+gml_GlobalScript_scr_os_checks
+gml_GlobalScript_ossafe_file_text_open_read
+gml_GlobalScript_scr_ossafe_init
+gml_GlobalScript_ossafe_savedata_load_old_check
+gml_GlobalScript_scr_ds_list_write
+gml_GlobalScript_ossafe_file_text_open_write
+gml_GlobalScript_ossafe_file_text_eof
+gml_GlobalScript_button1_h
+gml_GlobalScript_ossafe_file_text_close
+gml_GlobalScript_button1_r
+gml_GlobalScript_draw_enable_alphablend
+gml_GlobalScript_ossafe_fill_rectangle
+gml_GlobalScript_scr_controls_default
+gml_GlobalScript_ossafe_file_delete
+gml_GlobalScript_scr_init_launch_parameters
+gml_GlobalScript_up_h
+gml_GlobalScript_button2_h
+gml_GlobalScript_ossafe_file_exists
+gml_GlobalScript_button3_p
+gml_GlobalScript_scr_wrap
+gml_GlobalScript_ossafe_ini_close
+gml_GlobalScript_ossafe_file_text_write_real
+gml_GlobalScript_right_p
+gml_GlobalScript_scr_draw_background_ps4
+gml_GlobalScript_scr_ds_list_read
+gml_GlobalScript_texture_set_interpolation
+gml_GlobalScript_ossafe_file_text_read_string
+gml_GlobalScript_scr_init
+gml_GlobalScript_strlen
+gml_GlobalScript_right_h
+gml_GlobalScript_scr_ini_chapter
+gml_GlobalScript_button3_h
+gml_GlobalScript_scr_chapter_save_file_exists
+gml_GlobalScript_button1_p
+gml_GlobalScript_left_h
+gml_GlobalScript_instance_create
+gml_GlobalScript_ossafe_file_text_write_string
+gml_GlobalScript_ossafe_savedata_load
+gml_GlobalScript_ossafe_file_text_readln
+gml_GlobalScript_game_restart_true
+gml_GlobalScript_ossafe_savedata_save
+gml_GlobalScript_ossafe_file_text_writeln
+gml_GlobalScript_down_h
+gml_GlobalScript_ossafe_file_text_read_real
+gml_GlobalScript_up_p
+gml_GlobalScript_snd_free_all
+gml_GlobalScript_scr_gamepad_axis_check
+gml_GlobalScript_object_get_depth
+gml_GlobalScript_ossafe_fill_rectangle_color
+gml_GlobalScript_left_p
+gml_GlobalScript_down_p
+gml_GlobalScript_button2_p
+gml_GlobalScript_substr
+gml_Object_obj_ui_version_Create_0
+gml_Object_obj_ui_version_Draw_0
+gml_Object_obj_screen_start_Create_0
+gml_Object_obj_screen_start_Step_0
+gml_Object_obj_screen_start_Draw_0
+gml_Object_obj_ui_chapter_Create_0
+gml_Object_obj_ui_chapter_Step_0
+gml_Object_obj_ui_chapter_Draw_0
+gml_Object_obj_init_console_Create_0
+gml_Object_obj_init_console_Other_72
+gml_Object_obj_init_console_Draw_77
+gml_Object_obj_init_console_Draw_76
+gml_Object_obj_screen_select_footer_Create_0
+gml_Object_obj_screen_select_footer_Step_0
+gml_Object_obj_screen_loading_Create_0
+gml_Object_obj_screen_loading_Alarm_0
+gml_Object_obj_screen_loading_Draw_0
+gml_Object_obj_ui_choice_Create_0
+gml_Object_obj_ui_choice_Step_0
+gml_Object_obj_ui_choice_Draw_0
+gml_Object_obj_screen_select_list_Create_0
+gml_Object_obj_screen_select_list_Step_0
+gml_Object_obj_screen_transition_Create_0
+gml_Object_obj_screen_transition_Step_0
+gml_Object_obj_screen_transition_Other_5
+gml_Object_obj_screen_transition_Draw_0
+gml_Object_obj_ui_grid_Create_0
+gml_Object_obj_ui_grid_Step_0
+gml_Object_obj_init_pc_Create_0
+gml_Object_obj_init_pc_Alarm_0
+gml_Object_obj_init_pc_Step_1
+gml_Object_obj_init_pc_Draw_77
+gml_Object_obj_input_Create_0
+gml_Object_obj_input_Step_1
+gml_Object_obj_CHAPTER_SELECT_Create_0
+gml_Object_obj_CHAPTER_SELECT_Step_0
+gml_Object_obj_CHAPTER_SELECT_Other_72
+gml_Object_obj_screen_select_Create_0
+gml_Object_obj_gamecontroller_Create_0
+gml_Object_obj_gamecontroller_Alarm_0
+gml_Object_obj_gamecontroller_Step_1
+gml_Object_obj_gamecontroller_Other_75
+gml_Object_obj_ui_grid_line_Create_0
+gml_Object_obj_ui_grid_line_Draw_0
+gml_Object_obj_restart_true_Create_0
+gml_Object_obj_restart_true_Alarm_0
+nullish
+login_sso
+operagx-yyc
+subscription
+lts-upgrade
+gmrt-android
+gmrt-linux
+gmrt-macos
+filt+fx
+intellisense
+obj_lang_settings
+gml_Object_obj_lang_settings_Create_0
+gml_Object_obj_lang_settings_Step_0
+gml_Object_obj_lang_settings_Draw_0
+gml_Object_obj_lang_settings_Other_62
+gml_Object_obj_gamecontroller_Draw_64
+gml_Object_obj_gamecontroller_Step_0
+gml_Object_obj_gamecontroller_Other_62
+gml_Object_obj_gamecontroller_Draw_73
+gml_Object_obj_gamecontroller_Other_5
+gml_GlobalScript_add_font
+add_font
+gml_GlobalScript_add_sprite
+add_sprite
+gml_GlobalScript_array_includes
+array_includes
+gml_GlobalScript_change_language
+change_language
+gml_GlobalScript_get_lang_folder_path
+get_lang_folder_path
+gml_GlobalScript_get_lang_setting
+get_lang_setting
+gml_GlobalScript_get_struct_field
+get_struct_field
+gml_GlobalScript_safe_parse_json
+safe_parse_json
+gml_GlobalScript_scr_file_exists_stuff
+scr_file_exists_stuff
+gml_GlobalScript_scr_get_font
+scr_get_font
+gml_GlobalScript_scr_get_lang_string
+scr_get_lang_string
+gml_GlobalScript_scr_get_sprite
+scr_get_sprite
+gml_GlobalScript_scr_init_localization
+scr_init_localization
+gml_GlobalScript_scr_lang_load
+scr_lang_load
+gml_GlobalScript_scr_load_json
+scr_load_json
+gml_GlobalScript_stringsetloc
+stringsetloc
+gml_GlobalScript_add_font_old
+gml_GlobalScript_add_sprite_old
+gml_GlobalScript_array_includes_old
+gml_GlobalScript_change_language_old
+gml_GlobalScript_get_lang_folder_path_old
+gml_GlobalScript_get_lang_setting_old
+gml_GlobalScript_get_struct_field_old
+gml_GlobalScript_safe_parse_json_old
+gml_GlobalScript_scr_file_exists_stuff_old
+gml_GlobalScript_scr_get_font_old
+gml_GlobalScript_scr_get_lang_string_old
+gml_GlobalScript_scr_get_sprite_old
+gml_GlobalScript_scr_init_localization_old
+gml_GlobalScript_scr_lang_load_old
+gml_GlobalScript_scr_load_json_old
+gml_GlobalScript_stringsetloc_old
+gml_Object_obj_CHAPTER_SELECT_Create_0_old
+gml_Object_obj_gamecontroller_Create_0_old
+gml_Object_obj_gamecontroller_Draw_73_old
+gml_Object_obj_gamecontroller_Other_62_old
+gml_Object_obj_init_pc_Create_0_old
+gml_Object_obj_lang_settings_Create_0_old
+gml_Object_obj_lang_settings_Draw_0_old
+gml_Object_obj_lang_settings_Other_62_old
+gml_Object_obj_lang_settings_Step_0_old
+gml_Object_obj_screen_loading_Create_0_old
+gml_Object_obj_screen_select_footer_Create_0_old
+gml_Object_obj_screen_start_Create_0_old
+gml_Object_obj_screen_start_Step_0_old
+gml_Object_obj_ui_chapter_Create_0_old
+gml_Object_obj_ui_choice_Create_0_old
+gml_Object_obj_ui_choice_Draw_0_old
+gml_Object_obj_ui_version_Create_0_old
+gml_Object_obj_ui_version_Draw_0_old
+gml_GlobalScript_scr_init_old
+gml_GlobalScript_scr_controls_default_old
+gml_Script_add_font
+gml_Script_add_sprite
+gml_Script_array_includes
+gml_Script_change_language
+gml_Script_get_lang_folder_path
+gml_Script_get_lang_setting
+gml_Script_get_struct_field
+gml_Script_safe_parse_json
+gml_Script_scr_file_exists_init
+gml_Script_scr_file_exists
+gml_Script_scr_letter_fix
+gml_Script_scr_buffer_load
+gml_Script_scr_get_font
+gml_Script_scr_get_lang_string
+gml_Script_scr_get_sprite
+gml_Script_scr_init_localization
+gml_Script_scr_lang_load
+gml_Script_scr_load_json
+gml_Script_stringsetloc
+gml_Script_anon_gml_Object_obj_lang_settings_Create_0_0_gml_Object_obj_lang_settings_Create_0
+option
+xx_options
+xxoff_heart
+yy_options
+yyoff_options
+xx_mid
+yy_return
+config_text
+return_text
+lang_choice_text
+spec_mode_text
+tr_songs_text
+spec_mode_desc_disabled
+spec_mode_desc_enabled
+version_text
+options
+spec_mode_switch
+translated_songs_switch
+options_count
+update_strings
+instance_deactivate_all
+instance_activate_object
+array_push
+obj_lang_settings_1_0
+LANGUAGE CONFIG
+obj_lang_settings_2_0
+Return
+obj_lang_settings_3_0
+obj_lang_settings_4_0
+obj_lang_settings_5_0
+Language
+: 
+obj_lang_settings_6_0
+Special Mode
+obj_lang_settings_7_0
+Translated Songs
+obj_lang_settings_8_0
+Special Mode disabled
+description (leave space
+if no need)
+obj_lang_settings_9_0
+Special Mode enabled
+description (leave space
+if no need)
+obj_lang_settings_10_0
+Current version - {0}; Latest available - {1}
+language
+special_mode
+enable_translated_songs_switch
+translated_songs
+keyboard_check_released
+url_open
+link
+back_pressed
+last_translation_version
+version_to_string
+cur_translation_version
+@@GetInstance@@
+description
+xx_off
+lang_desc
+gml_Script_anon_gml_Object_obj_gamecontroller_Other_62_0_gml_Object_obj_gamecontroller_Other_62
+gml_Script____struct___0_gml_Object_obj_gamecontroller_Other_62
+gml_Script____struct___1_gml_Object_obj_gamecontroller_Other_62
+lang_changes_call
+lang_changes
+string_to_version
+is_version_greater
+versions
+is_valid_version
+valid
+dtv
+files_list
+datas_list
+datas_loading
+ver
+last_version
+translation_version_description
+translation_version_changes_files
+translation_version_changes_datas
+translation_external_update
+files_in_upload
+datas_in_upload
+filenames
+program_directory
+loading_error
+loading_new_translation_files
+loaded_files
+loaded_datas
+settings_loaded
+copy_files_from_tmp
+update_changes_file
+update_language
+clear_tmp
+files_url
+load_datas
+load_files
+datanames
+@@try_hook@@
+json_parse
+@@try_unhook@@
+show_message
+@@finish_catch@@
+variable_struct_get_names
+array_sort
+variable_struct_get
+is_array
+variable_struct_set
+buffer_load
+file_bin_open
+file_bin_size
+___struct___0
+___struct___1
+Loaded broken JSON file changes.json
+ ({0})
+{0}{1}:
+{2}
+
+files
+datas
+external_update
+\\?\
+tmp/
+408
+settings.json
+http_status
+data.win
+_windows/data.win
+/data.win
+sizeDownloaded
+contentLength
+lang_change
+err
+lang_change_desc
+cur_version
+should_external_update
+files_mp
+datas_mp
+desc
+flag
+ii
+ind
+file_buffer
+path
+path_to
+orig_file
+ld_load_state
+last_folded_text
+last_unfolded_text
+panel_visible
+desc_folded
+current_time
+load_settings
+max
+draw_rectangle_colour
+draw_set_valign
+draw_text
+keyboard_check_pressed
+obj_gamecontroller_Create_1_0
+List of changes. Press [Q] to expand.
+
+obj_gamecontroller_Create_2_0
+List of changes. Press [Q] to fold.
+
+obj_gamecontroller_Draw_73_5_0
+Loading
+obj_gamecontroller_Draw_73_4_0
+Succesfully updated to version {0}.
+Have a nice play.
+obj_gamecontroller_Draw_73_4_1
+Something went wrong.
+HTTP error - {0}.
+obj_gamecontroller_Draw_73_1_0
+Found new version {0} of translation.
+Your current version is {1}.
+Press [G] to download new version.
+obj_gamecontroller_Draw_73_2_0
+Found new version {0} of translation.
+Your current version is {1}.
+It's advised to install
+new version manually.
+obj_gamecontroller_Draw_73_3_0
+To close press: [P]
+[P]
+.
+/
+obj_gamecontroller_Draw_73_8_0
+Loading {0}: {1}%
+obj_gamecontroller_Draw_73_7_0
+Loaded {0}/{1} translation_files
+update_string
+can_tr_be_loaded
+loading_string
+w
+h
+xdispl
+ydispl
+w_small
+h_small
+fnt_name
+fnt_name_alt
+fnt_size
+fonts_range
+filename_ttf
+filename_ttf_alt
+filename_otf
+filename_otf_alt
+font
+font_map
+asset_get_index
+font_get_italic
+font_get_bold
+font_add
+ds_map_add
+fonts/
+.ttf
+.otf
+fr_num
+xoffset
+yoffset
+spr_speed
+spr_speed_type
+xoff
+yoff
+spd
+loaded_sprites
+sp_sprite
+chemg_sprite_map
+spm_sprite
+sprite_get_number
+int64
+sprite_add
+sprite_get_xoffset
+sprite_get_yoffset
+sprite_get_width
+sprite_get_height
+sprite_get_speed
+sprite_get_speed_type
+sprite_get_bbox_mode
+sprite_set_bbox_mode
+sprite_get_bbox_bottom
+sprite_get_bbox_right
+sprite_get_bbox_top
+sprite_get_bbox_left
+sprite_set_bbox
+sprite_set_speed
+sprites/
+.png
+frame_num
+sprites/sp_
+sp_
+sprites/spm_
+spm_
+spr_name
+spr_name_alt
+orig_sprite
+sprites_settings
+sprite_settings
+sprite
+sp_filename
+spm_filename
+LANG_DT
+lang_folder
+lang_settings
+val
+file_map
+dirslist
+scr_file_exists_init
+scr_file_exists
+scr_letter_fix
+buffer_cache_map
+scr_buffer_load
+file_find_first
+directory_exists
+file_find_next
+file_find_close
+ord
+is_string
+buffer_base64_decode
+buffer_base64_encode
+buffer_seek
+*
+dirsidx
+pathname
+slen
+sidx
+sord
+schr
+uniname
+test_buf
+test_base64
+fnt
+lang_map
+lang_orig
+lang_string_id
+lang_loaded
+loaded_sounds
+loaded_fonts
+lang_sprites
+lang_sounds
+fonts_arr
+font_add_enable_aa
+Calibri
+fnt_placeholder
+strings.json
+{}
+lang_dir
+orig_filename
+orig_map
+show_error
+'{0}' is empty.
+It may happen due to bad file loading.
+Please, reinstall mod via installer.
+Broken JSON file: 
+file: 
+does not exist
+function add_font() //gml_Script_add_font
+{}
+code
+function add_sprite() //gml_Script_add_sprite
+{}
+function array_includes() //gml_Script_array_includes
+{}
+function change_language() //gml_Script_change_language
+{}
+function get_lang_folder_path() //gml_Script_get_lang_folder_path
+{}
+function get_lang_setting() //gml_Script_get_lang_setting
+{}
+function get_struct_field() //gml_Script_get_struct_field
+{}
+function safe_parse_json() //gml_Script_safe_parse_json
+{}
+function scr_file_exists_stuff() //gml_Script_scr_file_exists_stuff
+{}
+function scr_get_font() //gml_Script_scr_get_font
+{}
+function scr_get_lang_string() //gml_Script_scr_get_lang_string
+{}
+function scr_get_sprite() //gml_Script_scr_get_sprite
+{}
+function scr_init_localization() //gml_Script_scr_init_localization
+{}
+function scr_lang_load() //gml_Script_scr_lang_load
+{}
+function scr_load_json() //gml_Script_scr_load_json
+{}
+function stringsetloc() //gml_Script_stringsetloc
+{}
+global.debug = 0;
+global.is_console = scr_is_switch_os() || os_type == os_ps4 || os_type == os_ps5;
+if (!variable_global_exists("bgm") || !audio_exists(global.bgm))
+{
+    global.bgm = -4;
+}
+scr_init();
+_current_state = UnknownEnum.Value_0;
+_chapter_in_progress = 0;
+_chapter_completed = 0;
+_target_chapter = -1;
+_restart_room = false;
+_launch_data = scr_init_launch_parameters();
+_pending_titles = [];
+_pending_title = -4;
+_load_type = UnknownEnum.Value_0;
+
+init = function()
+{
+    var max_chapter = UnknownEnum.Value_7;
+    var max_available_chapter = UnknownEnum.Value_5;
+    _current_state = UnknownEnum.Value_1;
+    for (var i = 0; i < max_available_chapter; i++)
+    {
+        var chapter = i + 1;
+        if (scr_chapter_save_file_exists(chapter) && !scr_completed_chapter_any_slot(chapter))
+        {
+            _chapter_in_progress = chapter;
+        }
+    }
+    if (_chapter_in_progress > 0)
+    {
+        _current_state = UnknownEnum.Value_2;
+    }
+    for (var i = 0; i < max_available_chapter; i++)
+    {
+        var chapter = i + 1;
+        if (scr_completed_chapter_any_slot(chapter))
+        {
+            _chapter_completed = chapter;
+        }
+    }
+    if (_chapter_completed > 0)
+    {
+        _current_state = UnknownEnum.Value_3;
+        if (_chapter_in_progress > _chapter_completed)
+        {
+            _current_state = UnknownEnum.Value_2;
+            if ((_chapter_in_progress - _chapter_completed) >= 2)
+            {
+                _current_state = UnknownEnum.Value_4;
+            }
+        }
+        if (_chapter_completed >= max_available_chapter)
+        {
+            _current_state = UnknownEnum.Value_4;
+        }
+    }
+    if (!is_original_launcher(_launch_data))
+    {
+        _current_state = UnknownEnum.Value_4;
+    }
+    change_state(_current_state);
+};
+
+change_state = function(arg0, arg1)
+{
+    _current_state = arg0;
+    switch (_current_state)
+    {
+        case UnknownEnum.Value_4:
+            with (obj_screen_start)
+            {
+                clean_up();
+            }
+            start_bgm();
+            create_select_screen();
+            break;
+        case UnknownEnum.Value_1:
+            stop_bgm();
+            create_start_screen();
+            break;
+        case UnknownEnum.Value_2:
+            stop_bgm();
+            create_continue_screen();
+            break;
+        case UnknownEnum.Value_3:
+            stop_bgm();
+            create_start_next_screen();
+            break;
+        case UnknownEnum.Value_5:
+            with (obj_screen_start)
+            {
+                clean_up();
+            }
+            _pending_titles = arg1;
+            if (scr_is_switch_os())
+            {
+                if (array_length(_pending_titles) > 1)
+                {
+                    _load_type = UnknownEnum.Value_1;
+                }
+            }
+            if (_load_type == UnknownEnum.Value_0)
+            {
+                _pending_title = _pending_titles[0];
+                var adjusted_list = [];
+                for (var i = 0; i < array_length(_pending_titles); i++)
+                {
+                    if (_pending_titles[i] == _pending_title)
+                    {
+                        continue;
+                    }
+                    adjusted_list[array_length(adjusted_list)] = _pending_titles[i];
+                }
+                _pending_titles = adjusted_list;
+                create_load_prompt_screen(_pending_title.title);
+            }
+            else
+            {
+                create_load_prompt_multiple_screen(_pending_titles);
+            }
+            break;
+        case UnknownEnum.Value_6:
+            with (obj_screen_start)
+            {
+                clean_up();
+            }
+            create_load_deny_confirm_screen();
+            break;
+        case UnknownEnum.Value_0:
+            with (obj_screen_start)
+            {
+                clean_up();
+            }
+            break;
+    }
+};
+
+create_start_screen = function()
+{
+    var start_text = (global.lang == "en") ? "Would you like to start from Chapter 1?" : "Chapter 1から始めますか？";
+    var yes_text = (global.lang == "en") ? "Yes" : "はい";
+    var no_text = (global.lang == "en") ? "No" : "いいえ";
+    var choices = [new create_choice(yes_text, UnknownEnum.Value_0), new create_choice(no_text, UnknownEnum.Value_1)];
+    var choice_offset = (global.lang == "ja") ? -20 : 0;
+    var start_screen = instance_create(0, 0, obj_screen_start);
+    start_screen.init(id, start_text, choices, choice_offset);
+    start_screen.fade_in();
+};
+
+create_continue_screen = function()
+{
+    var continue_text = "Continue from Chapter " + string(_chapter_in_progress) + "?";
+    if (global.lang == "ja")
+    {
+        continue_text = "Chapter " + string(_chapter_in_progress) + "から続けますか？";
+    }
+    var yes_text = (global.lang == "en") ? "Yes" : "はい";
+    var no_text = (global.lang == "en") ? "No" : "いいえ";
+    var choices = [new create_choice(yes_text, UnknownEnum.Value_0), new create_choice(no_text, UnknownEnum.Value_1)];
+    var choice_offset = (global.lang == "ja") ? -20 : 0;
+    var start_screen = instance_create(0, 0, obj_screen_start);
+    start_screen.init(id, continue_text, choices, choice_offset);
+    start_screen.fade_in();
+};
+
+create_start_next_screen = function()
+{
+    var continue_text = "Chapter " + string(_chapter_completed) + " was completed.";
+    if (global.lang == "ja")
+    {
+        continue_text = "Chapter " + string(_chapter_completed) + "はクリア済みです。";
+    }
+    var play_next_text = "Play Chapter " + string(_chapter_completed + 1);
+    if (global.lang == "ja")
+    {
+        play_next_text = "Chapter " + string(_chapter_completed + 1) + "をプレイ";
+    }
+    var chapter_select_text = (global.lang == "en") ? "Chapter Select" : "チャプター選択";
+    var choices = [new create_choice(play_next_text, UnknownEnum.Value_0), new create_choice(chapter_select_text, UnknownEnum.Value_1)];
+    var start_screen = instance_create(0, 0, obj_screen_start);
+    var choice_offset = (global.lang == "en") ? -70 : -100;
+    start_screen.init(id, continue_text, choices, choice_offset);
+    start_screen.fade_in();
+};
+
+create_select_screen = function()
+{
+    var select_screen = instance_create(0, 0, obj_screen_select);
+    select_screen.init(id);
+    select_screen.fade_in();
+};
+
+create_load_prompt_screen = function(arg0)
+{
+    var load_text = scr_get_app_title(arg0) + "Save Data found.\_nImport this Save Data?\_n(This will only be asked once.)";
+    if (global.lang == "ja")
+    {
+        load_text = scr_get_app_title(arg0) + "セーブデータを検出しました。\_nこのセーブデータを取り込みますか？\_n（この確認は一度しか行いません）";
+    }
+    var yes_text = (global.lang == "en") ? "Yes" : "はい";
+    var no_text = (global.lang == "en") ? "No" : "いいえ";
+    var choices = [new create_choice(yes_text, UnknownEnum.Value_0), new create_choice(no_text, UnknownEnum.Value_1)];
+    var choice_offset = (global.lang == "ja") ? -20 : 0;
+    var start_screen = instance_create(0, 0, obj_screen_start);
+    start_screen.init(id, load_text, choices, choice_offset);
+    start_screen.fade_in();
+};
+
+create_load_prompt_multiple_screen = function(arg0)
+{
+    var load_text = "Multiple DELTARUNE Save Files found.\_nWould you like to import one of these?\_n(This will only be asked once.)\_n \_n ";
+    if (global.lang == "ja")
+    {
+        load_text = "複数の『DELTARUNE』セーブデータが存在します。\_nどれか1つを取り込みますか？\_n（この確認は一度しか行いません）\_n \_n ";
+    }
+    var choices = [];
+    for (var i = 0; i < array_length(arg0); i++)
+    {
+        var prev_title = arg0[i];
+        var title_choice = scr_get_app_title_choice_text(prev_title.title);
+        var new_choice = new create_choice(title_choice, prev_title);
+        choices[array_length(choices)] = new_choice;
+    }
+    var do_not_text = (global.lang == "en") ? "Do Not Import" : "取り込まない";
+    choices[array_length(choices)] = new create_choice(do_not_text, UnknownEnum.Value_1);
+    var start_screen = instance_create(0, 0, obj_screen_start);
+    start_screen.init(id, load_text, choices, 0, -32);
+    start_screen.fade_in();
+};
+
+create_load_deny_confirm_screen = function()
+{
+    var deny_text = (global.lang == "en") ? "Proceed without importing?" : "取り込まずに進めますか？";
+    var yes_text = (global.lang == "en") ? "Yes" : "はい";
+    var no_text = (global.lang == "en") ? "No" : "いいえ";
+    var choices = [new create_choice(yes_text, UnknownEnum.Value_0), new create_choice(no_text, UnknownEnum.Value_1)];
+    var choice_offset = (global.lang == "ja") ? -20 : 0;
+    var start_screen = instance_create(0, 0, obj_screen_start);
+    start_screen.init(id, deny_text, choices, choice_offset);
+    start_screen.fade_in();
+};
+
+trigger_event = function(arg0, arg1)
+{
+    var event_name = arg0;
+    var event_value = arg1;
+    switch (_current_state)
+    {
+        case UnknownEnum.Value_0:
+            if (arg0 == "init_complete")
+            {
+                init();
+            }
+            else if (arg0 == "load_prompt")
+            {
+                change_state(UnknownEnum.Value_5, arg1);
+            }
+            break;
+        case UnknownEnum.Value_5:
+            if (event_value == UnknownEnum.Value_0)
+            {
+                global.savedata = _pending_title.save_data;
+                _restart_room = true;
+                change_state(UnknownEnum.Value_0);
+                with (obj_init_console)
+                {
+                    convert_loaded_file();
+                }
+            }
+            else if (event_value == UnknownEnum.Value_1)
+            {
+                if (_load_type == UnknownEnum.Value_0)
+                {
+                    if (array_length(_pending_titles) > 0)
+                    {
+                        change_state(UnknownEnum.Value_0);
+                        trigger_event("load_prompt", _pending_titles);
+                    }
+                    else
+                    {
+                        change_state(UnknownEnum.Value_6);
+                    }
+                }
+                else
+                {
+                    change_state(UnknownEnum.Value_6);
+                }
+            }
+            else
+            {
+                _pending_title = event_value;
+                global.savedata = _pending_title.save_data;
+                _restart_room = true;
+                change_state(UnknownEnum.Value_0);
+                with (obj_init_console)
+                {
+                    convert_loaded_file();
+                }
+            }
+            break;
+        case UnknownEnum.Value_6:
+            if (event_value == UnknownEnum.Value_0)
+            {
+                _restart_room = true;
+                change_state(UnknownEnum.Value_0);
+                with (obj_init_console)
+                {
+                    create_new_save_file();
+                }
+            }
+            else
+            {
+                room_restart();
+            }
+            break;
+        case UnknownEnum.Value_1:
+            if (event_value == UnknownEnum.Value_0)
+            {
+                _target_chapter = UnknownEnum.Value_1;
+                show_transition();
+            }
+            else
+            {
+                change_state(UnknownEnum.Value_4);
+            }
+            break;
+        case UnknownEnum.Value_2:
+            if (event_value == UnknownEnum.Value_0)
+            {
+                _target_chapter = _chapter_in_progress;
+                show_transition();
+            }
+            else
+            {
+                change_state(UnknownEnum.Value_4);
+            }
+            break;
+        case UnknownEnum.Value_3:
+            if (event_value == UnknownEnum.Value_0)
+            {
+                _target_chapter = _chapter_completed + 1;
+                show_transition();
+            }
+            else
+            {
+                change_state(UnknownEnum.Value_4);
+            }
+            break;
+        case UnknownEnum.Value_4:
+            if (event_name == "launch_game")
+            {
+                _target_chapter = event_value;
+                show_transition();
+            }
+            else if (event_value == UnknownEnum.Value_4)
+            {
+                quit();
+            }
+            else if (event_value == UnknownEnum.Value_5)
+            {
+                toggle_language();
+            }
+            break;
+    }
+};
+
+show_transition = function()
+{
+    if (instance_exists(obj_screen_transition))
+    {
+        exit;
+    }
+    if (global.bgm != -4)
+    {
+        audio_sound_gain(global.bgm, 0, 500);
+    }
+    var sound_file = get_chapter_confirm_sound(_target_chapter);
+    var volume = 1;
+    if (_target_chapter == 3)
+    {
+        volume = 0.7;
+    }
+    audio_play_sound(sound_file, 50, 0, volume);
+    var delay = round(audio_sound_length(sound_file) * room_speed);
+    var transition = instance_create(0, 0, obj_screen_transition);
+    transition.init(id, _target_chapter, delay);
+    transition.start(launch_game);
+};
+
+launch_game = function(arg0)
+{
+    audio_stop_all();
+    var chapstring = string(_target_chapter);
+    var parameters = get_chapter_switch_parameters();
+    if (scr_is_switch_os())
+    {
+        game_change("rom:/chapter" + chapstring + "_switch/", parameters);
+    }
+    else
+    {
+        switch (os_type)
+        {
+            case os_windows:
+                game_change("/chapter" + chapstring + "_windows", "-game data.win" + parameters);
+                break;
+            case os_ps4:
+                game_change("", "-game /app0/games/chapter" + chapstring + "_ps4/game.win" + parameters);
+                break;
+            case os_ps5:
+                game_change("", "-game /app0/games/chapter" + chapstring + "_ps5/game.win" + parameters);
+                break;
+            case os_macosx:
+                game_change("chapter" + chapstring + "_mac", parameters);
+                break;
+        }
+    }
+};
+
+quit = function()
+{
+    game_end();
+};
+
+toggle_language = function()
+{
+    if (_restart_room)
+    {
+        exit;
+    }
+    _restart_room = true;
+    var target_lang = (global.lang == "en") ? "ja" : "en";
+    global.lang = target_lang;
+    ossafe_ini_open("true_config.ini");
+    ini_write_string("LANG", "LANG", global.lang);
+    ossafe_ini_close();
+    ossafe_savedata_save();
+    if (!global.is_console)
+    {
+        room_restart();
+    }
+};
+
+start_bgm = function()
+{
+    if (global.bgm == -4 || !audio_is_playing(global.bgm))
+    {
+        global.bgm = audio_play_sound(AUDIO_DRONE, 15, 1);
+    }
+};
+
+stop_bgm = function()
+{
+    if (global.bgm != -4)
+    {
+        audio_stop_sound(global.bgm);
+        global.bgm = -4;
+    }
+};
+
+if (global.is_console)
+{
+    var console_init = instance_create(0, 0, obj_init_console);
+    console_init.init(id, _launch_data);
+}
+else
+{
+    var pc_init = instance_create(0, 0, obj_init_pc);
+    pc_init.init(id, _launch_data);
+}
+
+enum UnknownEnum
+{
+    Value_0,
+    Value_1,
+    Value_2,
+    Value_3,
+    Value_4,
+    Value_5,
+    Value_6,
+    Value_7
+}
+
+scr_init_touch_controls
+adjust_choices_x
+game_change_android
+game_get_speed
+game_set_speed
+gml_Object_obj_CHAPTER_SELECT_Create_0_0
+gml_Object_obj_CHAPTER_SELECT_Create_0_1
+gml_Object_obj_CHAPTER_SELECT_Create_0_2
+obj_lang_settings_0_0
+gml_Object_obj_CHAPTER_SELECT_Create_0_3
+gml_Object_obj_CHAPTER_SELECT_Create_0_4
+gml_Object_obj_CHAPTER_SELECT_Create_0_5
+gml_Object_obj_CHAPTER_SELECT_Create_0_6
+gml_Object_obj_CHAPTER_SELECT_Create_0_7
+Play Chapter {0}
+gml_Object_obj_CHAPTER_SELECT_Create_0_8
+gml_Object_obj_CHAPTER_SELECT_Create_0_9
+gml_Object_obj_CHAPTER_SELECT_Create_0_11
+gml_Object_obj_CHAPTER_SELECT_Create_0_12
+gml_Object_obj_CHAPTER_SELECT_Create_0_10
+language_config_text
+if (instance_number(obj_gamecontroller) > 1)
+{
+    instance_destroy();
+    exit;
+}
+is_connecting_controller = 3;
+gamepad_active = 0;
+gamepad_id = 0;
+gamepad_shoulderlb_reassign = 0;
+gamepad_type = "";
+if (!variable_global_exists("gamepad_type"))
+{
+    global.gamepad_type = "N/A";
+}
+
+gml_Script____struct___2_gml_Object_obj_gamecontroller_Create_0
+gml_Script____struct___3_gml_Object_obj_gamecontroller_Create_0
+gml_Script____struct___4_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_0_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_1_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_2_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_3_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_4_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_5_gml_Object_obj_gamecontroller_Create_0
+gml_Script____struct___5_gml_Object_obj_gamecontroller_Create_0
+gml_Script____struct___6_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_6_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_7_gml_Object_obj_gamecontroller_Create_0
+gml_Script____struct___7_anon_gml_Object_obj_gamecontroller_Create_0_7_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_8_gml_Object_obj_gamecontroller_Create_0
+gml_Script____struct___8_anon_gml_Object_obj_gamecontroller_Create_0_8_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_9_gml_Object_obj_gamecontroller_Create_0
+gml_Script____struct___9_anon_gml_Object_obj_gamecontroller_Create_0_9_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_10_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_11_gml_Object_obj_gamecontroller_Create_0
+gml_Script_anon_gml_Object_obj_gamecontroller_Create_0_12_gml_Object_obj_gamecontroller_Create_0
+init_external_dir
+savepath
+game_save_id
+working_directory
+langs_names
+languages_list
+update_lang_version
+add_file_to_upload_list
+datas_url
+zip_unzip
+string_pos_ext
+http_get
+variable_struct_exists
+http_get_file
+string_replace_all
+string_last_pos
+file_copy
+directory_destroy
+___struct___2
+___struct___3
+___struct___4
+___struct___5
+___struct___6
+___struct___7
+___struct___8
+___struct___9
+lang/
+lang.zip
+0.0.0
+changes.json
+lang_code
+{"name": "English"}
+..
+data_ch
+.win
+lang/changes.json
+tmp/changes.json
+tmp
+major_pos
+minor_pos
+changes_file
+changes
+settings
+path_from
+_parent = -4;
+roominit = 0;
+if (os_type == os_windows)
+{
+    window_enable_borderless_fullscreen(true);
+}
+
+init = function(arg0, arg1)
+{
+    _parent = arg0;
+    window_set_caption(get_title());
+    var isoriginallauncher = is_original_launcher(arg1);
+    var display_height = display_get_height();
+    var display_width = display_get_width();
+    window_size_multiplier = 1;
+    for (var _ww = 2; _ww < 12; _ww += 1)
+    {
+        if (display_width > (640 * _ww) && display_height > (480 * _ww))
+        {
+            window_size_multiplier = _ww;
+        }
+    }
+    var set_windowsize = false;
+    if (isoriginallauncher)
+    {
+        if (ossafe_file_exists("true_config.ini"))
+        {
+            ossafe_ini_open("true_config.ini");
+            var dofullscreen = ini_read_real("SCREEN", "FULLSCREEN", 0);
+            if (dofullscreen)
+            {
+                window_set_fullscreen(true);
+            }
+            else
+            {
+                set_windowsize = true;
+            }
+            ossafe_ini_close();
+        }
+        else
+        {
+            set_windowsize = true;
+        }
+    }
+    if (set_windowsize)
+    {
+        if (window_size_multiplier > 1)
+        {
+            window_set_size(640 * window_size_multiplier, 480 * window_size_multiplier);
+            alarm[0] = 1;
+        }
+    }
+    var _locale = os_get_language();
+    var _lang = (substr(_locale, 1, 2) != "ja") ? "en" : "ja";
+    global.lang = _lang;
+    if (ossafe_file_exists("true_config.ini"))
+    {
+        ossafe_ini_open("true_config.ini");
+        global.lang = ini_read_string("LANG", "LANG", _lang);
+        ossafe_ini_close();
+    }
+    if (!scr_has_ura_data())
+    {
+        for (var i = 0; i < UnknownEnum.Value_5; i++)
+        {
+            var chapter = i + 1;
+            scr_convert_ura_data(chapter);
+        }
+    }
+    _parent.trigger_event("init_complete");
+    isfullscreen = window_get_fullscreen();
+    var _input = instance_create(0, 0, obj_input);
+    _input.init();
+};
+
+enum UnknownEnum
+{
+    Value_5 = 5
+}
+
+_target_chapter = -1;
+_init = false;
+_callback = -4;
+_initialize_text = "";
+_font = 4;
+
+show_loading_screen = function(arg0, arg1)
+{
+    _target_chapter = arg0;
+    _callback = arg1;
+    _initialize_text = get_text(_target_chapter);
+    _font = get_font();
+    _init = true;
+    alarm[0] = 1;
+};
+
+get_text = function(arg0)
+{
+    var _text = "INITIALIZING\_nCHAPTER " + string(arg0);
+    if (global.lang == "ja")
+    {
+        _text = "CHAPTER " + string(arg0) + "を\_nはじめます";
+    }
+    if (arg0 == 0)
+    {
+        _text = "LOADING\_nCHAPTER\_nSELECT";
+        if (global.lang == "ja")
+        {
+            _text = "チャプター\_n選択画面\_nよみこみ中";
+        }
+    }
+    return _text;
+};
+
+get_font = function()
+{
+    return (global.lang == "en") ? 4 : 9;
+};
+
+gml_Object_obj_screen_loading_Create_0_0
+INITIALIZING
+CHAPTER {0}
+gml_Object_obj_screen_loading_Create_0_1
+_init = false;
+_parent = -4;
+_input_enabled = false;
+_choices = [];
+_choice_index = 0;
+_grid_display = -4;
+_alpha = 0;
+_fade_in = false;
+
+init = function(arg0)
+{
+    _parent = arg0;
+    var language_text = (global.lang == "en") ? "日本語" : "English";
+    var language_choice = instance_create(x + 260, y + 24, obj_ui_choice);
+    language_choice.init(id, language_text, UnknownEnum.Value_5);
+    language_choice.set_alpha(0);
+    language_choice.y -= 40;
+    if (global.lang == "en")
+    {
+        language_choice.set_font(1);
+    }
+    else
+    {
+        language_choice.set_font(2);
+    }
+    _choices = [language_choice];
+    if (!global.is_console)
+    {
+        var quit_text = (global.lang == "en") ? "Quit" : "終了";
+        var quit_choice = instance_create(x + 180, y + 24, obj_ui_choice);
+        quit_choice.init(id, quit_text, UnknownEnum.Value_4);
+        quit_choice.set_alpha(0);
+        quit_choice.y -= 40;
+        language_choice.x = quit_choice.x + 140;
+        _choices = [quit_choice, language_choice];
+    }
+    var version_display = instance_create(x, y, obj_ui_version);
+    version_display.set_screen_state(UnknownEnum.Value_4);
+    _grid_display = instance_create(x + 584, y + 26, obj_ui_grid);
+    _init = true;
+};
+
+fade_in = function()
+{
+    _fade_in = true;
+    if (_grid_display != -4)
+    {
+        _grid_display.fade_in();
+    }
+};
+
+reset = function()
+{
+    _choice_index = 0;
+    for (var i = 0; i < array_length(_choices); i++)
+    {
+        var choice = _choices[i];
+        choice.reset();
+    }
+};
+
+highlight = function()
+{
+    for (var i = 0; i < array_length(_choices); i++)
+    {
+        var choice = _choices[i];
+        choice.reset();
+        if (i == _choice_index)
+        {
+            choice.highlight();
+        }
+    }
+};
+
+enable_input = function()
+{
+    _input_enabled = true;
+};
+
+disable_input = function()
+{
+    _input_enabled = false;
+    for (var i = 0; i < array_length(_choices); i++)
+    {
+        var choice = _choices[i];
+        choice.disable_input();
+    }
+};
+
+trigger_event = function(arg0, arg1)
+{
+    switch (arg1)
+    {
+        case UnknownEnum.Value_4:
+            disable_input();
+            _parent.trigger_event(arg0, arg1);
+            break;
+        case UnknownEnum.Value_5:
+            disable_input();
+            _parent.trigger_event(arg0, arg1);
+            break;
+    }
+};
+
+enum UnknownEnum
+{
+    Value_4 = 4,
+    Value_5
+}
+
+gml_Object_obj_screen_select_footer_Create_0_0
+Config
+gml_Object_obj_screen_select_footer_Create_0_1
+_parent = -4;
+_init = false;
+_text = "";
+_y_pos = 220;
+_input_enabled = false;
+_choices = [];
+_choice_index = 0;
+_alpha = 0;
+_scale = 1;
+_color = 16777215;
+_font = (global.lang == "en") ? 2 : 1;
+_text_prompt_y_pos = (global.lang == "en") ? 16 : 8;
+_line_height = (global.lang == "en") ? 16 : 18;
+_fade_in = false;
+_timer = 0;
+_version_display = -4;
+_register_display = false;
+_register_text = [];
+_prompt_text = [];
+
+init = function(arg0, arg1, arg2 = [], arg3 = 0, arg4 = 0)
+{
+    _parent = arg0;
+    _text = arg1;
+    if (string_pos("~", _text) != 0)
+    {
+        _register_display = true;
+        _prompt_text = string_split(_text, "#");
+        _register_text = string_split(_prompt_text[0], "~");
+    }
+    _y_pos -= 40;
+    for (var i = 0; i < array_length(arg2); i++)
+    {
+        var choice_data = arg2[i];
+        var choice = instance_create(280 + arg3, 260 + (i * 40) + arg4, obj_ui_choice);
+        choice.init(id, choice_data.choice_text, choice_data.choice_value);
+        choice.set_alpha(0);
+        choice.align_center();
+        choice.y -= 40;
+        _choices[array_length(_choices)] = choice;
+    }
+    _version_display = instance_create(x, 410, obj_ui_version);
+    _version_display.set_alpha(0);
+    init = true;
+    for (var i = 0; i < array_length(_choices); i++)
+    {
+        var choice = _choices[i];
+        if (i == _choice_index)
+        {
+            choice.highlight();
+            choice.disable_input();
+        }
+        else
+        {
+            choice.reset();
+        }
+    }
+};
+
+fade_in = function()
+{
+    _fade_in = true;
+};
+
+set_alpha = function(arg0)
+{
+    _alpha = arg0;
+};
+
+enable_input = function()
+{
+    _input_enabled = true;
+};
+
+disable_input = function()
+{
+    _input_enabled = false;
+    for (var i = 0; i < array_length(_choices); i++)
+    {
+        var choice = _choices[i];
+        choice.disable_input();
+    }
+};
+
+trigger_event = function(arg0, arg1)
+{
+    disable_input();
+    _parent.trigger_event(arg0, arg1);
+};
+
+enable_select = function()
+{
+    for (var i = 0; i < array_length(_choices); i++)
+    {
+        var choice = _choices[i];
+        if (i == _choice_index)
+        {
+            choice.highlight();
+        }
+        else
+        {
+            choice.reset();
+        }
+    }
+};
+
+clean_up = function()
+{
+    var i = array_length(_choices) - 1;
+    while (i >= 0)
+    {
+        var choice = _choices[i];
+        with (choice)
+        {
+            instance_destroy();
+        }
+        i--;
+    }
+    _choices = [];
+    instance_destroy();
+};
+
+gml_Script_anon_gml_Object_obj_screen_start_Create_0_8_gml_Object_obj_screen_start_Create_0
+_final_y_pos
+adjust_x
+if (!init)
+{
+    exit;
+}
+if (_fade_in)
+{
+    _alpha = lerp(_alpha, 1, 0.06);
+    _y_pos = lerp(_y_pos, 220, 0.14);
+    for (var i = 0; i < array_length(_choices); i++)
+    {
+        var choice = _choices[i];
+        choice.set_alpha(_alpha);
+        choice.y = lerp(choice.y, choice.ystart, 0.14);
+    }
+    _version_display.set_alpha(_alpha);
+    if (_alpha >= 1)
+    {
+        _fade_in = false;
+    }
+    _timer++;
+    if (_timer == 6)
+    {
+        enable_input();
+        enable_select();
+    }
+}
+if (!_input_enabled)
+{
+    exit;
+}
+if (up_p())
+{
+    audio_play_sound(snd_menumove, 50, 0);
+    _choice_index = scr_wrap(_choice_index - 1, 0, array_length(_choices) - 1);
+    enable_select();
+}
+else if (down_p())
+{
+    audio_play_sound(snd_menumove, 50, 0);
+    _choice_index = scr_wrap(_choice_index + 1, 0, array_length(_choices) - 1);
+    enable_select();
+}
+
+_chapter = 0;
+_init = false;
+_parent = -4;
+_chapter_choice = -4;
+_chapter_title = "";
+_title_enabled = true;
+_choices = [];
+_choice_index = 0;
+_scroll_enabled = false;
+_input_enabled = false;
+_enabled = false;
+_enable_select = false;
+_enable_confirm = false;
+_is_highlighted = false;
+_alpha = 0;
+_scale = 2;
+_color = 8421504;
+_font = (global.lang == "en") ? 2 : 1;
+_icon_index = UnknownEnum.Value_0;
+_completed_files = [];
+_fade_in = false;
+
+init = function(arg0, arg1)
+{
+    _parent = arg0;
+    _chapter = arg1;
+    _chapter_title = get_chapter_title(_chapter);
+    var chapter_text = "Chapter " + string(_chapter);
+    _chapter_choice = instance_create(x + 20, y + 26, obj_ui_choice);
+    _chapter_choice.init(id, chapter_text, UnknownEnum.Value_0);
+    _chapter_choice.y -= 40;
+    _chapter_choice.disable();
+    _chapter_choice.set_font(2);
+    _chapter_choice.set_alpha(0);
+    var play_text = (global.lang == "en") ? "Play" : "プレイする";
+    var cancel_text = (global.lang == "en") ? "Do Not" : "もどる";
+    var confirm_choice = instance_create(x + 220, y + 26, obj_ui_choice);
+    confirm_choice.init(id, play_text, UnknownEnum.Value_2);
+    confirm_choice.y -= 40;
+    confirm_choice.set_alpha(0);
+    var cancel_choice = instance_create(confirm_choice.x + 180, y + 26, obj_ui_choice);
+    cancel_choice.init(id, cancel_text, UnknownEnum.Value_3);
+    cancel_choice.y -= 40;
+    cancel_choice.set_alpha(0);
+    _choices = [confirm_choice, cancel_choice];
+    hide_choices();
+    y -= 40;
+    _init = true;
+};
+
+get_chapter = function()
+{
+    return _chapter;
+};
+
+fade_in = function()
+{
+    _fade_in = true;
+};
+
+enable = function()
+{
+    _enabled = true;
+    _icon_index = get_chapter_icon_index(_chapter);
+    _chapter_choice.enable();
+    for (var i = 0; i < 3; i++)
+    {
+        var is_completed = scr_completed_chapter_in_slot(_chapter, i);
+        _completed_files[array_length(_completed_files)] = is_completed;
+    }
+    for (var i = 0; i < array_length(_completed_files); i++)
+    {
+        var completed = _completed_files[i] == 1;
+        var current_exists = scr_chapter_save_file_exists_in_slot(_chapter, i);
+        if (completed && !current_exists)
+        {
+            _completed_files[i] = 2;
+        }
+    }
+};
+
+trigger_event = function(arg0, arg1)
+{
+    switch (arg1)
+    {
+        case UnknownEnum.Value_0:
+            _chapter_choice.hide_heart();
+            _chapter_choice.disable_input();
+            hide_title();
+            show_choices();
+            _parent.trigger_event("disable_scroll", arg1);
+            break;
+        case UnknownEnum.Value_3:
+            _chapter_choice.show_heart();
+            _chapter_choice.enable_input();
+            hide_choices();
+            show_title();
+            _parent.trigger_event("enable_scroll", arg1);
+            break;
+        case UnknownEnum.Value_2:
+            _scroll_enabled = false;
+            disable_input();
+            _parent.trigger_event("launch_game", _chapter);
+            break;
+    }
+};
+
+hide_title = function()
+{
+    _title_enabled = false;
+};
+
+show_title = function()
+{
+    _title_enabled = true;
+};
+
+hide_choices = function()
+{
+    _scroll_enabled = false;
+    for (var i = 0; i < array_length(_choices); i++)
+    {
+        var choice = _choices[i];
+        choice.reset();
+        choice.visible = false;
+    }
+};
+
+show_choices = function()
+{
+    _scroll_enabled = true;
+    _choice_index = 0;
+    highlight_choice();
+};
+
+highlight_choice = function()
+{
+    for (var i = 0; i < array_length(_choices); i++)
+    {
+        var choice = _choices[i];
+        choice.visible = true;
+        choice.reset();
+        if (i == _choice_index)
+        {
+            choice.highlight();
+        }
+    }
+};
+
+enable_input = function()
+{
+    _input_enabled = true;
+};
+
+disable_input = function()
+{
+    _input_enabled = false;
+};
+
+disable_all = function()
+{
+    disable_input();
+    _chapter_choice.disable_input();
+    for (var i = 0; i < array_length(_choices); i++)
+    {
+        var choice = _choices[i];
+        choice.disable_input();
+    }
+};
+
+highlight = function()
+{
+    _is_highlighted = true;
+    _color = 65535;
+    _chapter_choice.highlight();
+    enable_input();
+};
+
+reset = function()
+{
+    _is_highlighted = false;
+    _color = 16777215;
+    _chapter_choice.reset();
+    disable_input();
+};
+
+enum UnknownEnum
+{
+    Value_0,
+    Value_2 = 2,
+    Value_3
+}
+
+gml_Object_obj_ui_chapter_Create_0_0
+gml_Object_obj_ui_chapter_Create_0_1
+gml_Object_obj_ui_chapter_Create_0_2
+_parent = -4;
+_init = false;
+_input_enabled = false;
+_is_highlighted = false;
+_disabled = false;
+_input_buffer = 2;
+_input_time = _input_buffer;
+_heart_enabled = false;
+_text = "";
+_value = -4;
+_text_offset = 0;
+_alpha = 1;
+_scale = 2;
+_color = 16777215;
+_font = (global.lang == "en") ? 2 : 1;
+_centered = false;
+
+init = function(arg0, arg1, arg2)
+{
+    _parent = arg0;
+    _text = arg1;
+    _value = arg2;
+    _init = true;
+};
+
+align_center = function()
+{
+    _centered = true;
+};
+
+set_font = function(arg0)
+{
+    _font = arg0;
+};
+
+set_alpha = function(arg0)
+{
+    _alpha = arg0;
+};
+
+enable_input = function()
+{
+    _input_enabled = true;
+    _input_time = _input_buffer;
+};
+
+disable_input = function()
+{
+    _input_enabled = false;
+};
+
+disable = function()
+{
+    _disabled = true;
+    _color = 8421504;
+    disable_input();
+};
+
+enable = function()
+{
+    _disabled = false;
+    reset();
+};
+
+highlight = function()
+{
+    _is_highlighted = true;
+    _color = 65535;
+    show_heart();
+    enable_input();
+};
+
+reset = function()
+{
+    _is_highlighted = false;
+    _color = 16777215;
+    hide_heart();
+    disable_input();
+};
+
+select = function()
+{
+    audio_play_sound(snd_select, 50, 0);
+    _parent.trigger_event("select", _value);
+};
+
+hide_heart = function()
+{
+    _heart_enabled = false;
+};
+
+show_heart = function()
+{
+    _heart_enabled = true;
+};
+
+gml_Script_anon_gml_Object_obj_ui_choice_Create_0_13_gml_Object_obj_ui_choice_Create_0
+shift_y
+if (!_init)
+{
+    exit;
+}
+draw_set_color(_color);
+draw_set_alpha(_alpha);
+draw_set_font(_font);
+if (_heart_enabled)
+{
+    if (_centered)
+    {
+        var heart_offset = 0;
+        if (_font == 1)
+        {
+            heart_offset = 6;
+        }
+        draw_sprite_ext(spr_heart, 0, (320 - string_width(_text) - 30) + heart_offset, y + 8, _scale, _scale, 0, c_white, _alpha);
+    }
+    else
+    {
+        draw_sprite_ext(spr_heart, 0, x, y + 8, _scale, _scale, 0, c_white, _alpha);
+    }
+}
+if (_font == 1)
+{
+    _text_offset = -4;
+}
+if (_centered)
+{
+    if (_font == 1)
+    {
+        _text_offset = 0;
+    }
+    draw_set_halign(fa_center);
+    draw_text_transformed(320 + _text_offset, y, _text, _scale, _scale, 0);
+}
+else
+{
+    draw_set_halign(fa_left);
+    draw_text_transformed(x + 30 + _text_offset, y, _text, _scale, _scale, 0);
+}
+draw_set_halign(fa_left);
+draw_set_color(c_white);
+draw_set_alpha(1);
+
+_copyright_enabled = false;
+_copyright_text = "(C) Toby Fox 2018-2026";
+_version_text = "DELTARUNE " + get_version();
+_scale = 1;
+_alpha = 1;
+_font = 2;
+
+set_screen_state = function(arg0)
+{
+    if (arg0 == UnknownEnum.Value_4)
+    {
+        _copyright_enabled = true;
+    }
+};
+
+set_alpha = function(arg0)
+{
+    _alpha = arg0;
+};
+
+enum UnknownEnum
+{
+    Value_4 = 4
+}
+
+gml_Object_obj_ui_version_Create_0_0
+gml_Object_obj_ui_version_Create_0_1
+draw_set_color(c_gray);
+draw_set_alpha(_alpha);
+draw_set_font(_font);
+if (_copyright_enabled)
+{
+    draw_text_transformed(x + 16, y + 24, _copyright_text, _scale, _scale, 0);
+}
+draw_text_transformed(x + 16, y + 40, _version_text, _scale, _scale, 0);
+draw_set_color(c_white);
+draw_set_alpha(1);
+
+gml_Object_obj_ui_version_Draw_0_1
+Translation version - {0}
+function scr_init()
+{
+}
+
+function create_choice(arg0, arg1) constructor
+{
+    choice_text = arg0;
+    choice_value = arg1;
+}
+
+function get_chapter_confirm_sound(arg0)
+{
+    switch (arg0)
+    {
+        case UnknownEnum.Value_1:
+            return 2;
+            break;
+        case UnknownEnum.Value_2:
+            return 1;
+            break;
+        case UnknownEnum.Value_3:
+            return 3;
+            break;
+        case UnknownEnum.Value_4:
+            return 5;
+            break;
+        case UnknownEnum.Value_5:
+            return 0;
+            break;
+        default:
+            return 4;
+            break;
+    }
+}
+
+function get_chapter_title(arg0)
+{
+    switch (arg0)
+    {
+        case UnknownEnum.Value_1:
+            return (global.lang == "en") ? "The Beginning" : "はじまり";
+            break;
+        case UnknownEnum.Value_2:
+            return (global.lang == "en") ? "A Cyber's World" : "サイバーワールド";
+            break;
+        case UnknownEnum.Value_3:
+            return (global.lang == "en") ? "Late Night" : "レイトナイト";
+            break;
+        case UnknownEnum.Value_4:
+            return (global.lang == "en") ? "Prophecy" : "予言";
+            break;
+        case UnknownEnum.Value_5:
+            return (global.lang == "en") ? "Festival Day" : "お祭り";
+            break;
+        default:
+            return "- -";
+            break;
+    }
+}
+
+function get_version()
+{
+    var version = "v23";
+    return version;
+}
+
+function get_chapter_icon_index(arg0)
+{
+    switch (arg0)
+    {
+        case UnknownEnum.Value_1:
+            return UnknownEnum.Value_1;
+            break;
+        case UnknownEnum.Value_2:
+            return UnknownEnum.Value_2;
+            break;
+        case UnknownEnum.Value_3:
+            return scr_completed_chapter_any_slot(arg0) ? UnknownEnum.Value_4 : UnknownEnum.Value_3;
+            break;
+        case UnknownEnum.Value_4:
+            return UnknownEnum.Value_5;
+            break;
+        case UnknownEnum.Value_5:
+            return UnknownEnum.Value_6;
+            break;
+        default:
+            return UnknownEnum.Value_0;
+            break;
+    }
+}
+
+function get_title()
+{
+    var title = "DELTARUNE";
+    return title;
+}
+
+enum UnknownEnum
+{
+    Value_0,
+    Value_1,
+    Value_2,
+    Value_3,
+    Value_4,
+    Value_5,
+    Value_6
+}
+
+gml_GlobalScript_scr_init_0_0
+gml_GlobalScript_scr_init_0_1
+gml_GlobalScript_scr_init_0_2
+gml_GlobalScript_scr_init_0_3
+gml_GlobalScript_scr_init_0_4
+gml_GlobalScript_scr_init_4
+gml_GlobalScript_scr_init_6
+function scr_controls_default()
+{
+    global.button0 = gp_face1;
+    global.button1 = gp_face2;
+    global.button2 = gp_face4;
+    if (os_type == os_ps4 || os_type == os_ps5)
+    {
+        var os_map = os_get_info();
+        var ps4_confirm_button = undefined;
+        if (os_map != -1)
+        {
+            var mapsize = ds_map_size(os_map);
+            var key = ds_map_find_first(os_map);
+            for (var i = 0; i < (mapsize - 1); i++)
+            {
+                if (key == "enter_button_assign")
+                {
+                    ps4_confirm_button = ds_map_find_value(os_map, key);
+                }
+                else
+                {
+                    key = ds_map_find_next(os_map, key);
+                }
+            }
+            ds_map_destroy(os_map);
+        }
+        if (ps4_confirm_button == 0)
+        {
+            global.button0 = gp_face2;
+            global.button1 = gp_face1;
+        }
+        else
+        {
+            global.button0 = gp_face1;
+            global.button1 = gp_face2;
+        }
+        global.button2 = gp_face4;
+    }
+    else if (scr_is_switch_os())
+    {
+        global.button0 = gp_face2;
+        global.button1 = gp_face1;
+        global.button2 = gp_face4;
+    }
+    global.default_button0 = global.button0;
+    global.default_button1 = global.button1;
+    global.default_button2 = global.button2;
+    global.input_k[0] = vk_down;
+    global.input_k[1] = vk_right;
+    global.input_k[2] = vk_up;
+    global.input_k[3] = vk_left;
+    global.input_k[4] = ord("Z");
+    global.input_k[5] = ord("X");
+    global.input_k[6] = ord("C");
+    global.input_k[7] = vk_enter;
+    global.input_k[8] = vk_shift;
+    global.input_k[9] = vk_control;
+    global.input_g[0] = gp_padd;
+    global.input_g[1] = gp_padr;
+    global.input_g[2] = gp_padu;
+    global.input_g[3] = gp_padl;
+    global.input_g[4] = global.button0;
+    global.input_g[5] = global.button1;
+    global.input_g[6] = global.button2;
+    global.input_g[7] = 999;
+    global.input_g[8] = 999;
+    global.input_g[9] = 999;
+    with (obj_gamecontroller)
+    {
+        gamepad_shoulderlb_reassign = 0;
+    }
+}
+
