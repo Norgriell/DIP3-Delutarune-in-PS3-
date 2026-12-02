@@ -1,0 +1,1 @@
+var code = "function scr_84_get_sound(arg0)\n{\n    var sound_file_name = arg0;\n    if (global.lang == \"ja\")\n    {\n        sound_file_name += \"_ja\";\n    }\n    return asset_get_index(sound_file_name);\n}\n";

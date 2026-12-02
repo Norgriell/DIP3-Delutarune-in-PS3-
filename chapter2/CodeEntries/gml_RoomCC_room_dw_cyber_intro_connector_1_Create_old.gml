@@ -1,0 +1,1 @@
+var code = "if (global.plot < 51)\n{\n    extflag = \"npc2\";\n    sprite_index = spr_plugboy_cower;\n    scr_depth();\n}\nelse\n{\n    var plugboy_npc = instance_create(x, y, obj_npc_room);\n    plugboy_npc.sprite_index = spr_npc_plugboy;\n    with (plugboy_npc)\n    {\n        scr_depth();\n    }\n    instance_destroy();\n}\n";

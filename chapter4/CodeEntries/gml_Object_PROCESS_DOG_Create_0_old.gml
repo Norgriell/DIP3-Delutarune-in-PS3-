@@ -1,0 +1,1 @@
+var code = "visible = 1;\nimage_xscale = 2;\nimage_yscale = 2;\nx = room_width / 2;\ny = room_height / 2;\nSONG_THAT_EMERGES_FROM_A_SLEEPING_DOG = snd_init(\"dogcheck.ogg\");\nmus_loop_ext(SONG_THAT_EMERGES_FROM_A_SLEEPING_DOG, 1, 0.9 + random(0.1));\nimage_speed = 0.05;\nwindow_set_caption(\"DOGTARUNE\");\n";

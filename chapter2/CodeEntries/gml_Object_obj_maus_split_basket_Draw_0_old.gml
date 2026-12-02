@@ -1,0 +1,1 @@
+var code = "draw_self();\nif (draw_in)\n{\n    draw_sprite_ext(spr_maus_intext, 0, x - 40, y - draw_in_timer, 2, 2, 0, c_white, 2 - (draw_in_timer / 10));\n    draw_in_timer++;\n}\nif (instance_exists(obj_maus_split))\n{\n}\n";

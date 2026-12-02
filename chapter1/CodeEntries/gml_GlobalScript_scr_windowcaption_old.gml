@@ -1,0 +1,1 @@
+var code = "function scr_windowcaption(arg0)\n{\n    if (global.tempflag[10] == 1)\n    {\n        window_set_caption(scr_84_get_lang_string(\"scr_windowcaption_slash_scr_windowcaption_gml_1_0\"));\n    }\n    else\n    {\n        window_set_caption(arg0);\n    }\n}\n";

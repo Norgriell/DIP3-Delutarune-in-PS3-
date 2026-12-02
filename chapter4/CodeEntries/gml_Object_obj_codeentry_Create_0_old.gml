@@ -1,0 +1,1 @@
+var code = "dholdbuff = 0;\nuholdbuff = 0;\nubuff = 0;\nmpos = 0;\ncon = 0;\ntimer = 0;\nnoquit = false;\ndrawbox = true;\ncur_jewel = 0;\nside = 0;\ndepth = 0;\nmaxnum = 9;\ntxtcolor = 16777215;\nxoff = 0;\nyoff = 0;\nboxwidth = -1;\nboxheight = 3;\nresult = -1;\nentrystring = \"\";\nnumcount = 3;\nfor (var i = 0; i < 10; i++)\n{\n    correctcode[i] = 0;\n    num[i] = 0;\n}\n";

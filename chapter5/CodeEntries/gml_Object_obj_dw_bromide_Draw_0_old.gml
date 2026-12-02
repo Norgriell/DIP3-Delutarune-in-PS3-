@@ -1,0 +1,1 @@
+var code = "if (global.interact == 0)\n{\n    exit;\n}\nif (con < 0)\n{\n    exit;\n}\nif (_bromide_sprite == -4)\n{\n    exit;\n}\ndraw_sprite(_bromide_sprite, 0, camerax(), _bromide_y);\nif (_bromide_sprite == 6200 && global.lang == \"ja\")\n{\n    draw_sprite(spr_bromide_r_tag, 0, camerax() + 263, _bromide_y + 791);\n}\n";

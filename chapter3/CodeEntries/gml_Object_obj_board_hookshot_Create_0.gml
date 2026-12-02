@@ -1,0 +1,14 @@
+hookdaddy = 0;
+timer = 0;
+con = 0;
+init = 0;
+lastposx = x;
+lastposy = y;
+scr_darksize();
+hookedobj = 0;
+xoffset = 0;
+yoffset = 0;
+hookablelist[0] = 440;
+array_insert(hookablelist, array_length(hookablelist), 362);
+array_insert(hookablelist, array_length(hookablelist), 1411);
+array_insert(hookablelist, array_length(hookablelist), 780);

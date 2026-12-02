@@ -1,0 +1,1 @@
+var code = "function scr_miniface_init_flowers()\n{\n    var face_list = [4895, 2168, 3300, 2556, 4868, 1691];\n    for (var i = 0; i < array_length(face_list); i++)\n    {\n        global.writerimg[i] = face_list[i];\n    }\n}\n";

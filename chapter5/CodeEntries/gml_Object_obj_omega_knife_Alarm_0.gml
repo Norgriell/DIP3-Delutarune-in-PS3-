@@ -1,0 +1,4 @@
+if (!looplocked)
+{
+    active = true;
+}

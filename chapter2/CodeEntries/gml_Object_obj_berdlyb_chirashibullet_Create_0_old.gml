@@ -1,0 +1,1 @@
+var code = "scr_bullet_init();\nactive = 0;\nscr_rememberxy();\nstartx = x;\nstarty = y;\nphase = 0;\nlerpPoint = 0;\nrotationSpeed = irandom(25) + 5;\nrotationDir = 1;\nif (irandom(1) == 0)\n{\n    rotationDir = -1;\n}\nfireoffset = irandom(5);\ntargetAngle = 0;\ntimer = 0;\ndelay = 0;\ndifficulty = 0;\ncolor_timer = 0;\nstart_angle = -999;\nimage_speed = 0;\n";

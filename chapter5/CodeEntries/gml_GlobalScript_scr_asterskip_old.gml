@@ -1,0 +1,1 @@
+var code = "function scr_asterskip()\n{\n    if (aster == 1 && autoaster == 1)\n    {\n        length += 2;\n        mystring = string_insert(\"||\", mystring, i);\n    }\n    if (aster == 2)\n    {\n        aster = 1;\n    }\n}\n";

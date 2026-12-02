@@ -1,0 +1,1 @@
+var code = "targetString = \"D\";\nenteredString = \"\";\ntextImage = 0;\npressed = 0;\ndown = 0;\npressedBuffer = 0;\ninit = 0;\nimage_speed = 0;\ndepth = 900000 - y;\ncontroller = 1129;\npressable = 1;\nactorpress = false;\nbouncecon = 0;\nbouncetimer = 0;\ndrawY = 0;\nwon = false;\n";

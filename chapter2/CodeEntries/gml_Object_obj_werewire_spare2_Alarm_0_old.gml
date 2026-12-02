@@ -1,0 +1,1 @@
+var code = "x -= 41;\ny -= 35;\nsprite_index = spr_plugboy_spare;\nspareanim = instance_create(x, y, obj_spareanim);\nspareanim.sprite_index = sprite_index;\nspareanim.image_index = image_index;\nspareanim.image_xscale = image_xscale;\nspareanim.image_yscale = image_yscale;\ninstance_destroy();\n";

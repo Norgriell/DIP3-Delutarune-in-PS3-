@@ -1,0 +1,1 @@
+var code = "function scr_miniface_init_clover()\n{\n    global.writerimg[1] = spr_miniface_clover_happy;\n    global.writerimg[2] = spr_miniface_clover_mad;\n    global.writerimg[3] = spr_miniface_clover_sad;\n}\n";

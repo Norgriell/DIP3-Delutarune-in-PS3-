@@ -1,0 +1,1 @@
+var code = "if (room == room_dw_castle_area_2)\n{\n    if (y >= 560)\n    {\n        image_index += 2;\n    }\n    if (x >= (room_width / 2))\n    {\n        image_index += 1;\n    }\n}\nimage_xscale = 2;\nimage_yscale = 2;\nimage_speed = 0;\nscr_depth();\n";

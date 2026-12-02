@@ -1,0 +1,16 @@
+event_inherited();
+bulletletter = stringsetloc("$", "obj_spamton_wordbullet_Create_0_gml_1_0");
+sinesize = abs(ystart - obj_growtangle.y);
+sinesign = sign(obj_growtangle.y - ystart);
+mouthx = 0;
+creator = 0;
+type = 0;
+scale = 1;
+init = 0;
+rawspeed = 0;
+targetx = obj_heart.x + 8;
+targety = obj_heart.y + 8;
+timer = 0;
+truey = y;
+fauxdirection = 180;
+tracked = false;

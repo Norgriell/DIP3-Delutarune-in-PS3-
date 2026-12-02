@@ -1,0 +1,1 @@
+var code = "scr_bullet_init();\ndestroyonhit = 0;\ngrazepoints = 3;\nparentid = -1;\ntimer = 0;\nimage_angle = parentid.image_angle;\nimage_xscale = 0;\nvisible = true;\ndepth = obj_heart.depth - 1;\nif (global.lang == \"ja\")\n{\n    sprite_index = spr_rouxls_biplane_flag_ja;\n}\n";

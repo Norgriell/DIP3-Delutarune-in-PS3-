@@ -1,0 +1,15 @@
+anim_spd = 0.2;
+image_speed = anim_spd;
+image_xscale = 2;
+image_yscale = image_xscale;
+visi = false;
+playing = false;
+silhouette = true;
+sweat = false;
+tailwag = false;
+crying = false;
+sweat_index = 0;
+tail_index = 0;
+cry_index = 0;
+swas = -1;
+sprites = [[2479, 0, false, false, -1, false], [5231, 0, true, false, -1, false], [6564, 0, true, false, -1, false], [2038, 0, false, false, -1, false], [6755, 1, false, false, -1, false], [677, 1, false, false, -1, false], [200, 16, true, false, -1, false], [5441, 0, false, false, -1, false], [7368, 0, true, false, -1, false], [5199, 0, false, true, -1, false], [7017, 0, false, false, 494, false], [5441, 0, false, false, -1, true], [789, 1, false, false, 2570, false], [7450, 1, false, false, 5256, false], [8343, 0, false, true, -1, false], [3661, 0, false, true, -1, false], [5549, 0, false, false, -1, false], [1019, 0, false, false, -1, false]];

@@ -1,0 +1,28 @@
+draw_set_color(c_red);
+draw_set_font(scr_84_get_font("mainbig"));
+if (sprite_exists(mygif))
+{
+    sprite_index = mygif;
+    draw_self();
+    timer++;
+    if (sunkus_kb_check(vk_left))
+    {
+        image_index -= 1;
+    }
+    if (sunkus_kb_check(vk_right))
+    {
+        image_index += 1;
+    }
+    if (sunkus_kb_check_pressed(vk_up))
+    {
+        image_index++;
+    }
+    if (sunkus_kb_check_pressed(vk_down))
+    {
+        image_index++;
+    }
+}
+else
+{
+    draw_text(20, cameray() + 460, "GIF not found.");
+}

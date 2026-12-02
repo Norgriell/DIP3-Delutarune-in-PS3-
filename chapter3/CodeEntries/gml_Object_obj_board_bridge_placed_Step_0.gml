@@ -1,0 +1,4 @@
+if (permaactive)
+{
+    active = true;
+}

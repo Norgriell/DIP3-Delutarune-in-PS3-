@@ -1,0 +1,1 @@
+var code = "if (!init)\n{\n    init = 1;\n    var sprite_layer = layer_get_id(\"SIGN\");\n    var signsprite = findsprite(spr_dw_garden_exit, sprite_layer);\n    if (global.lang == \"ja\")\n    {\n        if (layer_sprite_exists(sprite_layer, signsprite))\n        {\n            layer_sprite_change(signsprite, spr_dw_garden_exit_ja);\n        }\n    }\n}\n";

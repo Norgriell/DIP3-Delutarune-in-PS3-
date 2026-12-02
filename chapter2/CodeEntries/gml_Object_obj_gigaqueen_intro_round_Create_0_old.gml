@@ -1,0 +1,1 @@
+var code = "timer = 0;\ndepth = -99999;\nimage_xscale = 1;\nimage_yscale = 1;\nimage_speed = 0;\nxoffset[4] = 0;\nyoffset[4] = 0;\nif (o_boxingcontroller.wireframe_boxing == 1)\n{\n    image_xscale = 0.5;\n    image_yscale = 0.5;\n}\n";

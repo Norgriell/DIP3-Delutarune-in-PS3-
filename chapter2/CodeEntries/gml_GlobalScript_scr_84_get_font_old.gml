@@ -1,0 +1,1 @@
+var code = "function scr_84_get_font(arg0)\n{\n    if (!variable_global_exists(\"chemg_last_get_font\"))\n    {\n        global.chemg_last_get_font = \"\";\n    }\n    if (arg0 != global.chemg_last_get_font)\n    {\n        global.chemg_last_get_font = arg0;\n    }\n    return ds_map_find_value(global.font_map, arg0);\n}\n";

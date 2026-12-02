@@ -1,0 +1,1 @@
+var code = "settinga = 0;\nsettingb = 0;\ntypingstyle = 0;\ntypingspeed = 3;\ntypingnoise = 144;\ncharshake = 1;\ninit = 0;\nchartimer = -1;\ncharmax = 1;\ntypingfinished = 0;\nwriterfinished = 0;\nimage_speed = 0;\nidealxscale = 1;\nidealyscale = 1;\ncon = 0;\nloopsprite = sprite_index;\nplaysound = 0;\n";

@@ -1,0 +1,1 @@
+var code = "if (debug)\n{\n    draw_sprite_ext(spr_pixel_white, 0, x, y - 4, 0.5, 2.5, 0, c_red, 1);\n    draw_sprite_ext(spr_pixel_white, 0, x - 4, y, 2.5, 0.5, 0, c_red, 1);\n    draw_set_font(fnt_small);\n    draw_text_outline(x - xoffset - 10, y - yoffset, sprite_get_name(sprite));\n}\n";

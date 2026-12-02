@@ -1,0 +1,1 @@
+var code = "setxy(3240, 280);\ntenna = instance_create(x, y, obj_actor_tenna);\ntrig = instance_create(x - 80, y - 200, obj_trigger_interact);\nwith (trig)\n{\n    scr_size(15, 17.5);\n    issolid = true;\n}\ncon = 0;\ntimer = 0;\ntalked = 0;\n";

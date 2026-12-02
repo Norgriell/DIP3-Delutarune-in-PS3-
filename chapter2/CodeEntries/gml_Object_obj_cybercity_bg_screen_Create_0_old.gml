@@ -1,0 +1,1 @@
+var code = "sprite_index = scr_84_get_sprite(\"spr_ch2_cityscreen\");\nimage_speed = 0;\nimage_index = choose(0, 2, 4, 6, 8, 10, 12);\nanimtimer = 0;\nframetimer = 0;\ntimer = 0;\ncon = 0;\nsiner = random(30);\nimage_xscale = 0;\nimage_yscale = 0;\nscr_depth();\n";

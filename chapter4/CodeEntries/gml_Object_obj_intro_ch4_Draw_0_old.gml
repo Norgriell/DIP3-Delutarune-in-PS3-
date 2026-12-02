@@ -1,0 +1,1 @@
+var code = "if (chapter4_text_alpha > 0)\n{\n    draw_set_alpha(chapter4_text_alpha);\n    draw_set_font(fnt_mainbig);\n    draw_set_color(c_white);\n    draw_set_halign(fa_center);\n    draw_set_valign(fa_top);\n    draw_text_ext(room_center_x, room_center_y + 60, \"CHAPTER 4\", 10, 900);\n    scr_84_set_draw_font(\"mainbig\");\n    draw_set_alpha(1);\n}\n";

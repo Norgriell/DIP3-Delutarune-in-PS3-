@@ -1,0 +1,1 @@
+var code = "function scr_dogcheck()\n{\n    if (scr_debug())\n    {\n        return 0;\n    }\n    var rooms = scr_get_room_list();\n    var dog_check = true;\n    for (var i = 0; i < array_length(rooms); i++)\n    {\n        if (rooms[i].room_id == global.currentroom)\n        {\n            dog_check = false;\n            break;\n        }\n    }\n    return dog_check;\n}\n";

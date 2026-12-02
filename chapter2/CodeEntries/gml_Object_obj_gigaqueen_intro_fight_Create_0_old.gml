@@ -1,0 +1,1 @@
+var code = "timer = 0;\nxoffset[5] = 0;\ndepth = -99999;\nletterspeed1 = 5;\nletterspeed2 = 2.5;\nimage_xscale = 0;\nimage_yscale = 0;\nsnd_play(snd_boxing_fight);\nif (o_boxingcontroller.wireframe_boxing == 1)\n{\n    letterspeed1 = 4;\n    letterspeed2 = 2;\n}\n";

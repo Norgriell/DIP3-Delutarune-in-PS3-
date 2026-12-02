@@ -1,0 +1,1 @@
+var code = "event_inherited();\nbulletletter = \"$\";\nsinesize = abs(ystart - obj_growtangle.y);\nsinesign = sign(obj_growtangle.y - ystart);\nmouthx = 0;\ncreator = 0;\ntype = 0;\nscale = 1;\ninit = 0;\nrawspeed = 0;\ntargetx = obj_heart.x + 8;\ntargety = obj_heart.y + 8;\ntimer = 0;\ntruey = y;\nfauxdirection = 180;\ntracked = false;\n";

@@ -1,0 +1,1 @@
+var code = "siner += 0.08;\n_curtains.palette_index = 0.4 + sin(siner);\n_cafe_counter.palette_index = 0.4 + sin(siner);\n_icecream.palette_index = 0.4 + sin(siner);\npal_swap_set(bg_castle_town_cafe_palette, 0.4 + sin(siner), false);\ndraw_sprite(bg_dw_castle_cafe, image_index, x, y);\npal_swap_reset();\n";

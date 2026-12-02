@@ -1,0 +1,1 @@
+var code = "con = 0;\ntimer = 0;\nlyric = \" \";\ntextalpha = 1;\ncreditalpha = 1;\nif (scr_is_switch_os())\n{\n    instance_create_depth(0, 0, 0, obj_switchAsyncHelper);\n}\nfor (i = 0; i < 8; i += 1)\n{\n    line[i] = \" \";\n    linecolor[i] = c_white;\n}\n";

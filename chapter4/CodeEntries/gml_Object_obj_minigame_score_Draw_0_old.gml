@@ -1,0 +1,1 @@
+var code = "draw_set_color(c_yellow);\ndraw_set_font(fnt_mainbig);\ndraw_set_alpha(image_alpha);\ndraw_text(x, y, stringsetloc(\"COMBO\", \"obj_minigame_score_slash_Draw_0_gml_4_0\"));\ndraw_set_color(c_white);\ndraw_set_alpha(1);\n";

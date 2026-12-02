@@ -1,0 +1,1 @@
+var code = "if (!show)\n{\n    exit;\n}\nif (instance_exists(owner))\n{\n    image_alpha = 0.5;\n}\ndraw_self();\ndraw_set_color(c_white);\ndraw_rectangle(bbox_left, bbox_top, bbox_right, bbox_bottom, true);\ndraw_set_font(fnt_mainbig);\ndraw_text(bbox_left, bbox_top, lifetime);\n";

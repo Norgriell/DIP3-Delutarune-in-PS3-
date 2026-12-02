@@ -1,0 +1,14 @@
+scr_darksize();
+image_index = 6;
+image_speed = 0;
+playerObj = 546;
+pointObj = 661;
+solidObj = 323;
+init = 0;
+moveCon = 0;
+moveClockwise = 1;
+grabbed = 0;
+sndbuff = 0;
+sndcount = 0;
+stuckcount = 0;
+stuckbuff = 0;

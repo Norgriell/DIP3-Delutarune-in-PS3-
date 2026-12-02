@@ -1,0 +1,1 @@
+var code = "sprite_index = scr_84_get_sprite(\"spr_battlemsg\");\nimage_index = 6;\nlerptimer = 0;\nimage_xscale = 4;\nimage_yscale = 0;\ndepth = -5;\ntimer = 0;\nimage_speed = 0;\nfirstnumber = 1;\nsecondnumber = 1;\n";

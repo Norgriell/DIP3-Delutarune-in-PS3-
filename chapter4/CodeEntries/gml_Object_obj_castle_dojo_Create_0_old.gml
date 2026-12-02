@@ -1,0 +1,1 @@
+var code = "scr_depth_alt();\ntimer = 0;\nsiner = 0;\ntileindex = 0;\ntilerate = 8;\ntilenum = sprite_get_number(spr_castle_dojo_discoball);\nfor (var i = 0; i < tilenum; i++)\n{\n    tilecolor[i] = 16777215;\n}\npalcolor[0] = 14874258;\npalcolor[1] = 10870271;\npalcolor[2] = 16777215;\n";

@@ -1,0 +1,1 @@
+var code = "if (scr_debug())\n{\n    if (!variable_global_exists(\"debug_fps_display\"))\n    {\n        exit;\n    }\n    if (!global.debug_fps_display)\n    {\n        exit;\n    }\n    draw_set_font(fnt_main);\n    draw_set_color(c_red);\n    draw_text(camerax(), cameray(), fps);\n    draw_set_color(c_white);\n}\n";

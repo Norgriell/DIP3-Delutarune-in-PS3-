@@ -1,0 +1,1 @@
+var code = "draw_set_font(fnt_mainbig);\ndraw_set_halign(fa_center);\ndraw_set_color(c_blue);\nif (red)\n{\n    draw_set_color(merge_color(c_red, c_black, 0.7));\n}\ndraw_text(x + 2, y + 2, blurb);\nvar _color = 16776960;\nif (red)\n{\n    _color = 255;\n}\ndraw_set_color(_color);\ndraw_text(x, y, blurb);\ndraw_set_halign(fa_left);\n";

@@ -1,0 +1,1 @@
+var code = "if (myinteract == 3)\n{\n    global.interact = 1;\n    scr_speaker(\"no_name\");\n    msgset(0, \"* Text time!!/%\");\n    d_make();\n    myinteract = 4;\n}\nif (myinteract == 4 && !d_ex())\n{\n    global.interact = 0;\n    myinteract = 5;\n}\nif (myinteract == 5)\n{\n    if (!place_meeting(x, y, obj_climb_kris))\n    {\n        myinteract = 0;\n    }\n}\n";

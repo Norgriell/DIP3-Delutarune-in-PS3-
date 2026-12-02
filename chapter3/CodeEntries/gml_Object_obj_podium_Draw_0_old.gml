@@ -1,0 +1,1 @@
+var code = "draw_self();\ndraw_set_color(c_white);\ndraw_set_font(fnt_main);\ndraw_text(x + 25, y + 32, string_hash_to_newline(podiumletter[0]));\ndraw_text(x + 41, y + 28, string_hash_to_newline(podiumletter[1]));\ndraw_text(x + 53, y + 22, string_hash_to_newline(podiumletter[2]));\n";

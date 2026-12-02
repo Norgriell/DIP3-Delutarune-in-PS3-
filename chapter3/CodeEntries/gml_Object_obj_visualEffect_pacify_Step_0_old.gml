@@ -1,0 +1,1 @@
+var code = "timer--;\nif (timer <= 0)\n{\n    var zobj = instance_create(x, y, obj_afterimage_grow);\n    zobj.sprite_index = spr_spare_z;\n    zobj.speed = 12;\n    zobj.direction = zcounter * 40;\n    zobj.friction = 1;\n    timer = 2;\n    zcounter++;\n}\nif (zcounter >= 9)\n{\n    instance_destroy();\n}\n";

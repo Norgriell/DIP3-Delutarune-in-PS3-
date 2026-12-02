@@ -1,0 +1,1 @@
+var code = "function scr_nextmsg()\n{\n    msgno += 1;\n    lineno = 0;\n    aster = 0;\n    halt = 0;\n    pos = 1;\n    alarm[0] = 1;\n    autoaster = 1;\n    mystring = nstring[msgno];\n    formatted = 0;\n    wxskip = 0;\n    sound_played = 0;\n    if (rate < 3)\n    {\n        firstnoise = 0;\n        alarm[2] = 1;\n    }\n}\n";

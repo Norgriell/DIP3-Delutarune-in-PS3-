@@ -1,0 +1,1 @@
+var code = "search = 0;\ntargetstring = \"weapon\";\ninit = 0;\nimage_xscale = 0;\nimage_yscale = 0;\nstate = 0;\nimage_speed = 0;\nstringlength = 0;\ntimer = 0;\ntypetimer = 0;\nchilddireciton = 180;\nspawndelay = 0;\nfirsttime = false;\ndamage = -1;\ntarget = -1;\nquick = false;\ndonttypeanything = 0;\n";

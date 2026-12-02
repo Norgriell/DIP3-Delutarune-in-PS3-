@@ -1,0 +1,1 @@
+var code = "flag = 0;\nimage_xscale = 2;\nimage_yscale = 2;\nimage_speed = 0;\nif (global.lang == \"ja\")\n{\n    sprite_index = spr_ja_mansion_switch_light;\n}\nimage_index = global.flag[flag];\nscr_depth();\n";

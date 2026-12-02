@@ -1,0 +1,1 @@
+var code = "if (small)\n{\n    draw_set_font(fnt_main);\n}\nelse\n{\n    draw_set_font(fnt_mainbig);\n}\ndraw_set_colour(image_blend);\ndraw_set_halign(fa_center);\ndraw_set_valign(fa_middle);\ndraw_set_alpha(image_alpha);\ndraw_text_transformed_outline(x, y, str, 1, image_yscale, 0);\ndraw_set_alpha(1);\ndraw_set_halign(fa_left);\ndraw_set_valign(fa_top);\n";

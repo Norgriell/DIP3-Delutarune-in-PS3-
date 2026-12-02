@@ -1,0 +1,1 @@
+var code = "if (!_enabled)\n{\n    exit;\n}\ndraw_set_alpha(1);\ndraw_set_color(c_white);\ndraw_set_font(scr_84_get_font(\"mainbig\"));\ndraw_text_ext(camerax() + 390, cameray() + 300, _text[_text_index], 30, 190);\n";

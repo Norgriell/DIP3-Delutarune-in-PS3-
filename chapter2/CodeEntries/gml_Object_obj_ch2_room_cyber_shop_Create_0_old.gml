@@ -1,0 +1,1 @@
+var code = "if (global.plot < 100)\n{\n    plugboy_npc = instance_create(420, 270, obj_npc_room);\n    plugboy_npc.sprite_index = spr_npc_plugboy_bandana;\n    with (plugboy_npc)\n    {\n        scr_depth();\n    }\n}\nelse\n{\n    instance_destroy();\n}\n";

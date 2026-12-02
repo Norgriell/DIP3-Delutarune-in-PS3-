@@ -1,0 +1,1 @@
+var code = "extflag = false;\nimage_speed = 0.1;\nsiner = 0;\ncon = 0;\ntimer = 0;\nimage_xscale = 4;\nimage_yscale = 0;\ndismiss = 0;\ndepth = 100000;\nactivecon = 1;\nextspawnflag = 0;\ncount = 0;\ninit = 0;\n";

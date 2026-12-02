@@ -1,0 +1,1 @@
+var code = "if (global.chapter == 4 && global.plot >= 290)\n{\n    pal_swap_set(bg_towntiles_palette, 1, false);\n    draw_self();\n    draw_sprite(spr_flowershop_sign, 0, 1255, 70);\n    pal_swap_reset();\n}\nelse\n{\n    draw_self();\n    draw_sprite(spr_flowershop_sign, 0, 1255, 70);\n}\n";

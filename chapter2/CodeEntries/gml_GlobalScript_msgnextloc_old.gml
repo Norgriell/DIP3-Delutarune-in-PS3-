@@ -1,0 +1,1 @@
+var code = "function msgnextloc(arg0, arg1)\n{\n    var str = arg0;\n    var localized_string_id = arg1;\n    if (!is_english())\n    {\n        str = scr_84_get_lang_string(localized_string_id);\n    }\n    msgnext(str);\n}\n";
